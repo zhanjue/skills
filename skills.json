@@ -65,6 +65,27 @@
           "url": "https://cruip.com/",
           "type": "website",
           "description": "高质量 Tailwind CSS / HTML / React / Next.js 着陆页与 SaaS 前端模板资源平台"
+        },
+        {
+          "name": "Vibe 词汇",
+          "repo": "",
+          "url": "https://vibe.wlongai.com/",
+          "type": "website",
+          "description": "Vibe 词汇 · 一个词，顶一段话（Vibe Coding 常用 UI/设计/交互提示词词汇表）"
+        },
+        {
+          "name": "UX Fundamentals and Principles",
+          "repo": "",
+          "url": "https://book.oiloil.org/en/articles/ux-fundamentals-and-principles",
+          "type": "website",
+          "description": "UX 基础与设计原则指南"
+        },
+        {
+          "name": "densancar X Post",
+          "repo": "",
+          "url": "https://x.com/densancar/status/2131144556624384330?a=4wir55Amoqu-Vss-hDY&s=46",
+          "type": "website",
+          "description": "X (Twitter) 前端/UI 设计参考分享"
         }
       ]
     },

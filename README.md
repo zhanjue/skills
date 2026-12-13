@@ -41,6 +41,9 @@
 | **hallmark** | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 前端设计质量评估与 UI 精修 Skill |
 | **astryx** | [meta/astryx](https://github.com/meta/astryx) | Meta 开源插件与前端工程化 Skill |
 | **Cruip** | [cruip.com](https://cruip.com/) | 高质量 Tailwind CSS / HTML / React / Next.js 着陆页与 SaaS 前端模板资源平台 |
+| **Vibe 词汇** | [vibe.wlongai.com](https://vibe.wlongai.com/) | Vibe 词汇 · 一个词，顶一段话（Vibe Coding 常用 UI/设计/交互提示词词汇表） |
+| **UX Fundamentals and Principles** | [book.oiloil.org](https://book.oiloil.org/en/articles/ux-fundamentals-and-principles) | UX 基础与设计原则指南 |
+| **densancar X Post** | [x.com](https://x.com/densancar/status/2131144556624384330?a=4wir55Amoqu-Vss-hDY&s=46) | X (Twitter) 前端/UI 设计参考分享 |
 
 ---
 
