@@ -17,6 +17,13 @@
           "url": "./custom/video-publish-workflow/SKILL.md",
           "type": "local",
           "description": "出视频标准流程 SOP：包含发布前违规检测（规避引导进群领安装包、快速变现等表述）与发布后评论区运营"
+        },
+        {
+          "name": "content-creation-system",
+          "repo": "",
+          "url": "./custom/content-creation-system/SKILL.md",
+          "type": "local",
+          "description": "精简版爆款内容创作流程 SOP：广泛打击×独特供给，素材→衔接点→选题包装→自检四步法"
         }
       ]
     },

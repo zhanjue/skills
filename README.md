@@ -28,6 +28,7 @@
 |---|---|---|
 | **skill-creator** | [`custom/skill-creator`](./custom/skill-creator/SKILL.md) | **创建 Skill 的元技能（SOP 工作说明书方法论）**：先梳理 SOP 再写 `SKILL.md`；支持「先跑通再沉淀」与「五要素搭框架+实测迭代」双模式；内置成熟工具三步精准移植、四层目录分离（`SKILL.md` / `references` / `scripts` / `assets`）与删旧替新健康度审计脚本 |
 | **video-publish-workflow** | [`custom/video-publish-workflow`](./custom/video-publish-workflow/SKILL.md) | **出视频标准流程 SOP**：发布前违规检测（规避引导进群领安装包、快速变现等敏感表述）+ 发布后评论区运营（首评置顶与互动） |
+| **content-creation-system** | [`custom/content-creation-system`](./custom/content-creation-system/SKILL.md) | **爆款内容创作流程 SOP**：广泛打击×独特供给，素材→衔接点→选题包装→自检四步法 |
 
 ---
 
