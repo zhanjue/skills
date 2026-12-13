@@ -59,6 +59,8 @@
 | **Dribbble - Thumbnail** | [dribbble.com](https://dribbble.com/search/Thumbnail) | Dribbble 上的封面/缩略图设计灵感与作品参考 |
 | **Adobe Express - YouTube Thumbnail Maker** | [adobe.com](https://www.adobe.com/express/create/thumbnail/youtube) | Adobe Express 免费在线 YouTube 封面/缩略图制作工具 |
 | **huashu-design** | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Huashu Design 3.4：HTML-native 设计 Skill（网页/App 原型/小红书图文/PPTX/动画/信息图，内置 92 种带样张风格库） |
+| **Topinspo** | [topinspo.design](https://topinspo.design/) | 精选设计灵感与视觉作品参考平台 |
+| **Wall of Icons - Icon Museum** | [icon.museum](https://icon.museum/wall) | 图标博物馆（Icon Museum）精选图标墙与图标设计灵感 |
 
 ---
 

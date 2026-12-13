@@ -148,6 +148,20 @@
           "url": "https://github.com/alchaincyf/huashu-design",
           "type": "github",
           "description": "Huashu Design 3.4：HTML-native 设计 Skill（网页/App 原型/小红书图文/PPTX/动画/信息图，内置 92 种带样张风格库）"
+        },
+        {
+          "name": "Topinspo",
+          "repo": "",
+          "url": "https://topinspo.design/",
+          "type": "website",
+          "description": "精选设计灵感与视觉作品参考平台"
+        },
+        {
+          "name": "Wall of Icons - Icon Museum",
+          "repo": "",
+          "url": "https://icon.museum/wall",
+          "type": "website",
+          "description": "图标博物馆（Icon Museum）精选图标墙与图标设计灵感"
         }
       ]
     },
