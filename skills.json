@@ -86,6 +86,13 @@
           "url": "https://x.com/densancar/status/2131144556624384330?a=4wir55Amoqu-Vss-hDY&s=46",
           "type": "website",
           "description": "X (Twitter) 前端/UI 设计参考分享"
+        },
+        {
+          "name": "Denotes",
+          "repo": "",
+          "url": "https://denotes.dev/",
+          "type": "website",
+          "description": "开发者与设计资源导航/笔记平台"
         }
       ]
     },
