@@ -28,91 +28,8 @@
       ]
     },
     {
-      "id": "frontend",
-      "name": "前端与 UI 设计 (Frontend & UI)",
-      "items": [
-        {
-          "name": "impeccable",
-          "repo": "pbakaus/impeccable",
-          "url": "https://github.com/pbakaus/impeccable",
-          "type": "github",
-          "description": "高质量前端与设计品味规范、审美与界面优化 Skill"
-        },
-        {
-          "name": "garden-skills",
-          "repo": "ConardLi/garden-skills",
-          "url": "https://github.com/ConardLi/garden-skills",
-          "type": "github",
-          "description": "包含 web-design-engineer、beautiful-article、motion-showreel、web-video-presentation、gpt-image-2、kb-retriever 等实用 Skill 合集"
-        },
-        {
-          "name": "taste-skill",
-          "repo": "Leonxlnx/taste-skill",
-          "url": "https://github.com/Leonxlnx/taste-skill",
-          "type": "github",
-          "description": "提升 AI 生成前端 UI 审美与交互质感的品味指南 Skill"
-        },
-        {
-          "name": "hallmark",
-          "repo": "Nutlope/hallmark",
-          "url": "https://github.com/Nutlope/hallmark",
-          "type": "github",
-          "description": "前端设计质量评估与 UI 精修 Skill"
-        },
-        {
-          "name": "astryx",
-          "repo": "meta/astryx",
-          "url": "https://github.com/meta/astryx",
-          "type": "github",
-          "description": "Meta 开源插件与前端工程化 Skill"
-        },
-        {
-          "name": "Cruip",
-          "repo": "",
-          "url": "https://cruip.com/",
-          "type": "website",
-          "description": "高质量 Tailwind CSS / HTML / React / Next.js 着陆页与 SaaS 前端模板资源平台"
-        },
-        {
-          "name": "Vibe 词汇",
-          "repo": "",
-          "url": "https://vibe.wlongai.com/",
-          "type": "website",
-          "description": "Vibe 词汇 · 一个词，顶一段话（Vibe Coding 常用 UI/设计/交互提示词词汇表）"
-        },
-        {
-          "name": "UX Fundamentals and Principles",
-          "repo": "",
-          "url": "https://book.oiloil.org/en/articles/ux-fundamentals-and-principles",
-          "type": "website",
-          "description": "UX 基础与设计原则指南"
-        },
-        {
-          "name": "densancar X Post",
-          "repo": "",
-          "url": "https://x.com/densancar/status/2131144556624384330?a=4wir55Amoqu-Vss-hDY&s=46",
-          "type": "website",
-          "description": "X (Twitter) 前端/UI 设计参考分享"
-        },
-        {
-          "name": "Denotes",
-          "repo": "",
-          "url": "https://denotes.dev/",
-          "type": "website",
-          "description": "开发者与设计资源导航/笔记平台"
-        },
-        {
-          "name": "Dinggao",
-          "repo": "",
-          "url": "https://dinggao.design/",
-          "type": "website",
-          "description": "60fps WebGL2 液态玻璃（Liquid Glass）与 AI UI 动效库"
-        }
-      ]
-    },
-    {
-      "id": "design",
-      "name": "封面与视觉设计 (Cover & Poster Design)",
+      "id": "cover",
+      "name": "封面与海报设计 (Cover & Poster Design)",
       "items": [
         {
           "name": "qiaomu-mondo-poster-design",
@@ -162,6 +79,47 @@
           "url": "https://www.adobe.com/express/create/thumbnail/youtube",
           "type": "website",
           "description": "Adobe Express 免费在线 YouTube 封面/缩略图制作工具"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "UI 与前端设计 (UI & Frontend Design)",
+      "items": [
+        {
+          "name": "impeccable",
+          "repo": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "type": "github",
+          "description": "高质量前端与设计品味规范、审美与界面优化 Skill"
+        },
+        {
+          "name": "garden-skills",
+          "repo": "ConardLi/garden-skills",
+          "url": "https://github.com/ConardLi/garden-skills",
+          "type": "github",
+          "description": "包含 web-design-engineer、beautiful-article、motion-showreel、web-video-presentation、gpt-image-2、kb-retriever 等实用 Skill 合集"
+        },
+        {
+          "name": "taste-skill",
+          "repo": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "type": "github",
+          "description": "提升 AI 生成前端 UI 审美与交互质感的品味指南 Skill"
+        },
+        {
+          "name": "hallmark",
+          "repo": "Nutlope/hallmark",
+          "url": "https://github.com/Nutlope/hallmark",
+          "type": "github",
+          "description": "前端设计质量评估与 UI 精修 Skill"
+        },
+        {
+          "name": "astryx",
+          "repo": "meta/astryx",
+          "url": "https://github.com/meta/astryx",
+          "type": "github",
+          "description": "Meta 开源插件与前端工程化 Skill"
         },
         {
           "name": "huashu-design",
@@ -169,6 +127,41 @@
           "url": "https://github.com/alchaincyf/huashu-design",
           "type": "github",
           "description": "Huashu Design 3.4：HTML-native 设计 Skill（网页/App 原型/小红书图文/PPTX/动画/信息图，内置 92 种带样张风格库）"
+        },
+        {
+          "name": "Cruip",
+          "repo": "",
+          "url": "https://cruip.com/",
+          "type": "website",
+          "description": "高质量 Tailwind CSS / HTML / React / Next.js 着陆页与 SaaS 前端模板资源平台"
+        },
+        {
+          "name": "Vibe 词汇",
+          "repo": "",
+          "url": "https://vibe.wlongai.com/",
+          "type": "website",
+          "description": "Vibe 词汇 · 一个词，顶一段话（Vibe Coding 常用 UI/设计/交互提示词词汇表）"
+        },
+        {
+          "name": "UX Fundamentals and Principles",
+          "repo": "",
+          "url": "https://book.oiloil.org/en/articles/ux-fundamentals-and-principles",
+          "type": "website",
+          "description": "UX 基础与设计原则指南"
+        },
+        {
+          "name": "densancar X Post",
+          "repo": "",
+          "url": "https://x.com/densancar/status/2131144556624384330?a=4wir55Amoqu-Vss-hDY&s=46",
+          "type": "website",
+          "description": "X (Twitter) 前端/UI 设计参考分享"
+        },
+        {
+          "name": "Denotes",
+          "repo": "",
+          "url": "https://denotes.dev/",
+          "type": "website",
+          "description": "开发者与设计资源导航/笔记平台"
         },
         {
           "name": "Topinspo",
@@ -187,9 +180,16 @@
       ]
     },
     {
-      "id": "ae",
-      "name": "AE 动效与 AI 剪辑 (Motion & Video Editing)",
+      "id": "effects",
+      "name": "特效与动效 (Effects & Motion)",
       "items": [
+        {
+          "name": "Dinggao",
+          "repo": "",
+          "url": "https://dinggao.design/",
+          "type": "website",
+          "description": "60fps WebGL2 液态玻璃（Liquid Glass）与 AI UI 动效库"
+        },
         {
           "name": "hyperframes",
           "repo": "heygen-com/hyperframes",
@@ -247,13 +247,6 @@
           "description": "开源 AI 视频 Agent：将任意 Coding Agent 转化为视频创作 Agent，并配备可随时修改生成结果的可视化编辑器"
         },
         {
-          "name": "master-skill",
-          "repo": "swaylq/master-skill",
-          "url": "https://github.com/swaylq/master-skill",
-          "type": "github",
-          "description": "包含 short-video-ads-master 等行业 Master OS 原型 Skill（短视频广告投放、脚本钩子、千川/巨量引擎优化）"
-        },
-        {
           "name": "Motion Array",
           "repo": "",
           "url": "https://motionarray.com/",
@@ -279,6 +272,13 @@
           "url": "https://github.com/KKKKhazix/human-writing",
           "type": "github",
           "description": "专门消除 AI 味、报告腔与套话的拟人化中文写作 Skill"
+        },
+        {
+          "name": "master-skill",
+          "repo": "swaylq/master-skill",
+          "url": "https://github.com/swaylq/master-skill",
+          "type": "github",
+          "description": "包含 short-video-ads-master 等行业 Master OS 原型 Skill（短视频广告投放、脚本钩子、千川/巨量引擎优化）"
         }
       ]
     }
