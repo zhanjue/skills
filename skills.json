@@ -93,6 +93,13 @@
           "url": "https://denotes.dev/",
           "type": "website",
           "description": "开发者与设计资源导航/笔记平台"
+        },
+        {
+          "name": "Dinggao",
+          "repo": "",
+          "url": "https://dinggao.design/",
+          "type": "website",
+          "description": "60fps WebGL2 液态玻璃（Liquid Glass）与 AI UI 动效库"
         }
       ]
     },

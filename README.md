@@ -45,6 +45,7 @@
 | **UX Fundamentals and Principles** | [book.oiloil.org](https://book.oiloil.org/en/articles/ux-fundamentals-and-principles) | UX 基础与设计原则指南 |
 | **densancar X Post** | [x.com](https://x.com/densancar/status/2131144556624384330?a=4wir55Amoqu-Vss-hDY&s=46) | X (Twitter) 前端/UI 设计参考分享 |
 | **Denotes** | [denotes.dev](https://denotes.dev/) | 开发者与设计资源导航/笔记平台 |
+| **Dinggao** | [dinggao.design](https://dinggao.design/) | 60fps WebGL2 液态玻璃（Liquid Glass）与 AI UI 动效库 |
 
 ---
 
