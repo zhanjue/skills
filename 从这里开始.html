@@ -1,0 +1,541 @@
+<!doctype html>
+<!-- skill-guide:v1 -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uPfjdiVOaFr6m2p6U+yZb+EVJJIFrO8uXSmpiv3/dmk='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>从这里开始 · 技能收藏夹</title>
+<style>
+:root{color-scheme:light;--ink:#192e2e;--muted:#576a6b;--line:#dce4e2;--green:#086b59;--soft:#e4f2ec;--paper:#f6f8f6;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:15px/1.62 "Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+button,input{font:inherit;color:inherit}
+button{background:none;border:none;cursor:pointer;padding:0}
+button,a{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #159b87;outline-offset:3px}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{line-height:1.35}
+h1{font-size:34px;letter-spacing:-1px}
+h2{font-size:21px}
+h3{font-size:16px;margin-bottom:8px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75;vertical-align:middle;flex-shrink:0}
+.wrap{width:min(1100px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.bar,.logo,nav,.stamp,.hero,.find,.short,.title,.barline,.filters,.actions,.guide-head,.foot,.back,.short .art{display:flex;align-items:center}
+.bar,.barline,.hero,.guide-head,.foot{justify-content:space-between;gap:16px}
+.bar{min-height:78px}
+.logo{font-size:20px;font-weight:700;gap:10px;white-space:nowrap}
+.mark{display:grid;place-items:center;background:var(--green);color:white;width:36px;height:36px;border-radius:11px}
+.mark svg{width:24px;height:24px}
+nav{gap:10px}
+nav button{display:flex;gap:7px;align-items:center;justify-content:center;padding:9px 17px;border-radius:9px;white-space:nowrap;font-weight:600;color:var(--muted)}
+nav button[aria-pressed=true]{background:var(--soft);color:var(--green)}
+.stamp{gap:7px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.stamp:before{content:"";width:7px;height:7px;border-radius:50%;background:#4a9580}
+.hero{margin:38px 0 25px}
+.hero p{margin-top:7px;color:var(--muted);font-size:14px}
+.find{width:48%;gap:12px;border-radius:14px;border:1px solid #c9d6d1;background:#fff;padding:0 16px;height:55px;box-shadow:0 3px 6px #1a503807;color:#657574}
+.find:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #00684f15}
+.find svg{width:22px;height:22px}
+.find input{flex:1;min-width:0;border:0;outline:none;background:none;color:var(--ink);height:100%;padding:0}
+.find input::placeholder{color:#6b7c78}
+kbd{border:1px solid var(--line);padding:1px 8px;border-radius:5px;font:15px/1.5 var(--mono);background:var(--paper)}
+#clear{font-size:13px;color:var(--green);padding:8px 0}
+.fast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.short{background:white;gap:15px;padding:20px;border-radius:15px;color:var(--ink);border:1px solid var(--line);box-shadow:0 2px 4px #19352f04;transition:border-color .15s,box-shadow .15s}
+.short:hover{border-color:#85b9a8;box-shadow:0 5px 12px #19352f0c;text-decoration:none}
+.short .art{justify-content:center;width:50px;height:50px;border-radius:14px;color:#096c5e;background:#e1f4ed;flex-shrink:0}
+.art svg{width:27px;height:27px;stroke-width:1.65}
+.short:nth-child(2) .art{color:#425caa;background:#e8edfe}
+.short:nth-child(3) .art{color:#96532d;background:#fceddf}
+.short:nth-child(4) .art{color:#974964;background:#fbe8ee}
+.short:nth-child(5) .art{color:#7352a2;background:#efeafa}
+.short:nth-child(6) .art{color:#396d83;background:#e2eff4}
+.short strong{display:block;font-size:17px}
+.short small{color:var(--muted);font:13px/1.5 var(--mono);display:block;overflow-wrap:anywhere;margin-top:2px}
+.short>svg{margin-left:auto;color:#778c89;align-self:flex-start}
+.short:hover>svg{color:var(--green)}
+#catalog{margin-top:35px}
+.title{gap:10px}
+#count{font-size:14px;color:var(--muted)}
+.switch,.back,#clear,.notice button{font-weight:600;color:var(--green);font-size:14px}
+.switch:hover,.notice button:hover,.back:hover,#clear:hover{text-decoration:underline;text-underline-offset:3px}
+.filters{gap:8px;margin:16px 0;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);border-radius:24px;background:white;font-size:14px;color:#3e5352;padding:6px 16px}
+.filters button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+nav button:hover,.filters button:hover,.actions a:hover,.more:hover,.guide-head a:hover{background:var(--soft);color:var(--green);text-decoration:none}
+.notice,.paper,.content,.empty{background:white;border:1px solid var(--line);border-radius:15px}
+.notice{margin:10px 0 17px;padding:16px 20px;color:#435754;line-height:1.9}
+.notice button{margin-left:8px}
+.notice b{color:var(--ink)}
+.content{overflow:hidden}
+ul{list-style:none;padding:0}
+#items li{display:grid;grid-template-columns:minmax(235px,0.92fr) minmax(270px,1.35fr) auto;align-items:center;gap:18px;padding:17px 21px;border-bottom:1px solid #e6ece9;overflow-wrap:anywhere}
+#items li:last-child{border-bottom:0}
+#items li:hover{background:#fafcfb}
+.label,.detail{min-width:0}
+.label>a,.label>b{color:var(--ink);font-size:16px;font-weight:650}
+.label>a:hover,.path:hover{color:var(--green)}
+.label small{display:block;font:13px/1.5 var(--mono);color:var(--muted);margin-top:3px}
+.kind{display:inline-block;color:#526762;background:#eff3f1;border-radius:5px;margin-left:8px;font-size:12px;padding:1px 7px;white-space:nowrap;vertical-align:1px}
+[data-kind=自研] .kind,[data-kind=合集主入口] .kind{color:var(--green);background:var(--soft)}
+[data-kind=归档异常] .kind,[data-view=index] .kind{background:#fff0dc;color:#92501e}
+.detail{font-size:14px;color:#394d4a}
+.path{display:block;color:var(--muted);font:12.5px/1.45 var(--mono);margin-top:3px}
+.actions{gap:8px;justify-content:flex-end}
+.actions a,.guide-head a{border-radius:8px;border:1px solid #cfe0da;color:var(--green);display:inline-flex;gap:6px;align-items:center;justify-content:center;padding:7px 12px;white-space:nowrap;font-size:13px;font-weight:600}
+.actions .folder{padding:7px 10px;color:var(--muted);border-color:var(--line)}
+.actions a svg{width:16px;height:16px}
+.more{width:100%;color:var(--green);padding:13px;border-top:1px solid var(--line);font-weight:600;font-size:14px}
+.empty{text-align:center;padding:40px 16px;overflow-wrap:anywhere}
+.empty button{margin-top:12px}
+.foot{padding:22px 0 32px;color:var(--muted);font-size:13px}
+.foot a{white-space:nowrap}
+#guide{display:grid;gap:16px}
+.paper{padding:23px 26px;min-width:0;overflow-wrap:anywhere}
+.paper h2{font-size:19px}
+.paper p{font-size:14px;color:#415652}
+.paper b{color:var(--ink)}
+.paper a{font-weight:600}
+.guide-head{margin-bottom:14px}
+.map{display:grid;grid-template-columns:132px minmax(165px,.55fr) 1.65fr;align-items:baseline;gap:4px 20px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.map a,code{font:14px/1.5 var(--mono)}
+.map a{font-weight:bold}
+.map span{color:var(--muted)}
+.map span a{font-family:inherit}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pairs p+p,.paper h2+p,.paper p+.switch,.paper p+p{margin-top:10px}
+.paper .switch{display:block;text-align:left}
+.missing{font:14px/1.7 var(--mono);color:var(--muted);margin-top:10px}
+@media(max-width:990px){
+.bar{gap:8px}.bar nav{gap:0}.bar nav button{padding:9px 12px}
+.short{padding:15px;gap:10px}.short .art{width:40px;height:42px}.short>svg{display:none}.short small{font-size:12px}
+#items li{grid-template-columns:1fr auto;gap:7px 16px}.detail{grid-column:1;grid-row:2}.actions{grid-column:2;grid-row:1/3}
+}
+@media(max-width:760px){
+.bar{flex-wrap:wrap;padding:16px 0 11px;row-gap:14px}
+.logo{font-size:18px;gap:8px}.mark{width:31px;height:31px}.stamp{font-size:12px}
+nav{order:3;width:100%}nav button{flex:1;font-size:14px}.bar nav button{padding:9px 4px}
+.hero{align-items:flex-start;flex-direction:column;gap:14px;margin:24px 0 18px}
+h1{font-size:28px}.hero p{margin-top:4px}.find{width:100%;height:49px;padding:0 13px;gap:9px}.find input{font-size:16px}.find input::placeholder{font-size:14px}kbd{display:none}
+.fast{grid-template-columns:1fr 1fr;gap:10px}
+#catalog{margin-top:25px}.filters{gap:7px;margin:13px 0}.filters button{font-size:13px;padding:7px 12px}
+.barline{flex-wrap:wrap;gap:8px}.title{gap:7px}h2{font-size:19px}.switch,#count{font-size:13px}
+.map{grid-template-columns:108px 1fr;column-gap:10px}.map span{grid-column:1/-1}
+.pairs{grid-template-columns:1fr}.paper,.notice{padding:16px}.foot{align-items:flex-start;flex-wrap:wrap;gap:5px}
+}
+@media(max-width:565px){
+.short{position:relative;display:block;padding:12px 13px;border-radius:12px}
+.short .art{width:35px;height:35px;border-radius:10px;margin-bottom:7px}.art svg{width:22px;height:22px}
+.short>svg{display:block;position:absolute;right:11px;top:14px;width:16px;height:16px}
+.short strong{font-size:15px}.short small{font-size:11px;line-height:1.3}
+#items li{display:block;padding:16px}.detail{margin-top:5px}.actions{justify-content:flex-start;margin-top:12px}
+.actions a{min-height:39px}.actions .folder:after{content:"文件夹"}.label small{margin-top:2px}
+.guide-head{align-items:flex-start;flex-wrap:wrap;gap:8px}
+}
+@media(max-width:380px){.short{padding:10px}.short small{font-size:10px}.stamp{font-size:11px}.bar nav button{gap:4px;font-size:13px}}
+[aria-disabled=true].short{background:#f2f4f3;color:#61726e}
+[aria-disabled=true].short small,[data-cat=待核验] .kind{color:#92501e}
+.paper pre{margin:12px 0;padding:12px 15px;border-radius:8px;background:var(--soft);color:var(--green);white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+@media(max-width:380px){.paper pre{padding:10px 8px}.paper pre code{font-size:12px}}
+</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="books" viewBox="0 0 24 24"><path d="M4 4v16m4-16v16m4-16v16m3-15 5 14M4 8h4M4 17h4"/></symbol>
+<symbol id="apps" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M17.5 14v7M14 17.5h7"/></symbol>
+<symbol id="read" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+<symbol id="tree" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><path d="M12 7v4m-7 5v-5h14v5"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 7q0-2 2-2h6l2 2h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Zm0 4h20"/></symbol>
+<symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="screen" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 6.5h.1M10 9v11"/></symbol>
+<symbol id="movie" viewBox="0 0 24 24"><path d="M3 9h18v10q0 2-2 2H5q-2 0-2-2ZM3 9 2 5l18-3 1 4ZM8 4l3 3m3-4 3 3M10 12.5v5l5-2.5Z"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m4 15 12-12a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3L9 20l-6 1Zm10-10 5 5M4 15l5 5m5 1h7"/></symbol>
+<symbol id="image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m4 19 4-4 2 2 6-6 5 5"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="M4 5h9M4 10h7M4 15h5M4 20h6m2-2 8-8 2 2-8 8-3 1ZM18 2v5m-2.5-2.5h5"/></symbol>
+<symbol id="puzzle" viewBox="0 0 24 24"><path d="M4 4h5a3 3 0 0 1 6 0h5v5a3 3 0 0 0 0 6v5h-5a3 3 0 0 0-6 0H4v-5a3 3 0 0 1 0-6Z"/></symbol>
+</svg>
+<header>
+<div class="wrap bar">
+<div class="logo"><span class="mark"><svg aria-hidden="true"><use href="#books"/></svg></span>技能收藏夹</div>
+<nav aria-label="导航">
+<button data-page="skill" aria-pressed="true"><svg aria-hidden="true"><use href="#apps"/></svg>找技能</button>
+<button data-page="ref" aria-pressed="false"><svg aria-hidden="true"><use href="#read"/></svg>看资料</button>
+<button data-page="guide" aria-pressed="false"><svg aria-hidden="true"><use href="#tree"/></svg>理解目录</button>
+</nav>
+<span class="stamp">本地快照 · <!-- refresh:date -->2026-12-13<!-- /refresh:date --></span>
+</div>
+</header>
+<main class="wrap">
+<div class="hero">
+<div><h1 id="heading">今天想做什么？</h1><p id="intro">点任务打开本地 SKILL.md，先看它适合做什么。</p></div>
+<div class="find" role="search"><svg aria-hidden="true"><use href="#glass"/></svg>
+<input id="query" type="search" autocomplete="off" spellcheck="false" aria-label="搜索全部收藏" placeholder="搜全部收藏，如口播、去 AI 味、garden-skills">
+<kbd id="hint">/</kbd><button id="clear" hidden>清空</button></div>
+</div>
+<noscript>以下为完整清单。启用浏览器的 JavaScript 后可搜索和筛选。</noscript>
+<div class="fast" id="fast"><!-- refresh:fast -->
+<a class="short" href="./frontend/garden-skills/skills/web-design-engineer/SKILL.md" title="frontend/garden-skills/skills/web-design-engineer/SKILL.md"><span class="art"><svg aria-hidden="true"><use href="#screen"/></svg></span><span><strong>设计网页</strong><small>web-design-engineer</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="short" href="./ae/hyperframes/skills/hyperframes/SKILL.md" title="ae/hyperframes/skills/hyperframes/SKILL.md"><span class="art"><svg aria-hidden="true"><use href="#movie"/></svg></span><span><strong>制作视频</strong><small>hyperframes</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="short" href="./writing/khazix-skills/khazix-writer/SKILL.md" title="writing/khazix-skills/khazix-writer/SKILL.md"><span class="art"><svg aria-hidden="true"><use href="#pen"/></svg></span><span><strong>写公众号长文</strong><small>khazix-writer</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="short" href="./design/qiaomu-mondo-poster-design/SKILL.md" title="design/qiaomu-mondo-poster-design/SKILL.md"><span class="art"><svg aria-hidden="true"><use href="#image"/></svg></span><span><strong>做封面海报</strong><small>qiaomu-mondo-poster-design</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="short" href="./writing/human-writing/human-writing/SKILL.md" title="writing/human-writing/human-writing/SKILL.md"><span class="art"><svg aria-hidden="true"><use href="#edit"/></svg></span><span><strong>去掉 AI 味</strong><small>human-writing</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="short" href="./custom/skill-creator/SKILL.md" title="custom/skill-creator/SKILL.md"><span class="art"><svg aria-hidden="true"><use href="#puzzle"/></svg></span><span><strong>创建新技能</strong><small>skill-creator</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<!-- /refresh:fast -->
+</div>
+<div id="guide">
+<section class="paper">
+<div class="guide-head"><h2>看清单找名字，看目录找文件</h2><a href="./skills.json">查看索引 ↗</a></div><!-- refresh:map -->
+<div class="map"><a href="./custom/">custom/</a><b>自研技能和提示词</b><span>3 个入口 · <a href="./custom/prompts/">思考提示词</a></span></div>
+<div class="map"><a href="./design/">design/</a><b>海报、原型与参考图</b><span>2 个入口 · cover → <a href="./design/qiaomu-mondo-poster-design/SKILL.md">qiaomu-mondo-poster-design</a>，ui → <a href="./design/huashu-design/SKILL.md">huashu-design</a>，<a href="./design/references/">参考图</a></span></div>
+<div class="map"><a href="./frontend/">frontend/</a><b>网页与界面</b><span>10 个入口 · ui → <a href="./frontend/impeccable/plugin/skills/impeccable/SKILL.md">impeccable</a>，ui → <a href="./frontend/garden-skills/">garden-skills</a><a href="./frontend/garden-skills/skills/">（6）</a>，ui → <a href="./frontend/taste-skill/skills/taste-skill/SKILL.md">taste-skill</a>，ui → <a href="./frontend/hallmark/skills/hallmark/SKILL.md">hallmark</a>，ui → <a href="./frontend/astryx/plugins/astryx/skills/astryx/SKILL.md">astryx</a></span></div>
+<div class="map"><a href="./ae/">ae/</a><b>动效、资料和行业原型</b><span>12 个入口 · effects → <a href="./ae/hyperframes/skills/hyperframes/SKILL.md">hyperframes</a><a href="./ae/hyperframes/skills/">（9）</a>，effects → <a href="./ae/creator-resources/">creator-resources</a><a href="./ae/creator-resources/skills/">（2）</a>，writing → <a href="./ae/master-skill/SKILL.md">master-skill</a></span></div>
+<div class="map"><a href="./writing/">writing/</a><b>长文、改稿与研究</b><span>7 个入口 · writing → <a href="./writing/khazix-skills/">khazix-skills</a><a href="./writing/khazix-skills/">（6）</a>，writing → <a href="./writing/human-writing/human-writing/SKILL.md">human-writing</a></span></div>
+<div class="map"><a href="./snapshots/">snapshots/</a><b>网页快照</b><span><a href="./snapshots/README.md">快照清单</a> · 本机有 15 组网页文件，9 组有内容，6 组异常。</span></div>
+<div class="map"><a href="./scripts/">scripts/</a><b>刷新、同步与归档</b><span>5 个管理脚本，不计入技能。</span></div>
+<!-- /refresh:map -->
+</section>
+<div class="pairs"><!-- refresh:summary -->
+<section class="paper">
+<h2>清单 36 条，本机找到 12 个仓库</h2>
+<p><a href="./skills.json">skills.json</a> 收录 3 个本地条目、15 个网站和 18 个第三方仓库。按项目名核对，2 个仓库位置吻合，10 个放在别处。</p>
+<p><b>同步前先搜项目名。</b>同步脚本只查「分类 ID / 项目名」下的 .git。全量同步可能另建一份，例如 <a href="./design/qiaomu-mondo-poster-design/">design/qiaomu-mondo-poster-design/</a> 会被当作缺少 cover/qiaomu-mondo-poster-design/。</p>
+<p>第三方仓库分类 ID 有 cover、ui、effects、writing。本机没找到的仓库如下。</p>
+<div class="missing">agent-video-pipeline · adu-motion-video · motiontemplates-all · video-talkcraft · video-shotcraft · openfilm</div>
+<button class="switch" data-page="index">查看 6 条缺少本地文件的记录 →</button>
+</section>
+<section class="paper">
+<h2>86 份 SKILL.md，先读哪一份？</h2>
+<p>包含点目录下的 36 份。按 SHA-256 去重有 75 种内容。这里只统计文件，不代表已安装或运行过。</p>
+<p><b>优先看「找技能」的 34 个入口。</b>合集直接进子目录读 SKILL.md。上表括号内是合集的入口数。impeccable 一般选 plugin 版，按客户端需要再查适配版本。</p>
+<p>其他路径按适配、内部技能、区块、原型和样例等分开。HyperFrames 同内容的两份优先读 .agents，广告原型先看 output/SKILL.md。</p>
+<button class="switch" data-page="extra">查其他 52 个路径 →</button>
+</section>
+<!-- /refresh:summary -->
+</div>
+<section class="paper">
+<h2>下次收藏怎么放</h2>
+<p><b>自己写的技能</b>放在 <code>custom/名字/SKILL.md</code>，零散提示词放在 <code>custom/prompts/</code>。纯参考图沿用 <code>design/references/</code>。网站先记入原清单，存档后到 snapshots 核对截图能否看到正文。</p>
+<p><b>外部合集</b>保留整个项目结构。现有 ae、design、frontend、writing 下的子目录被根仓库忽略，换机后可能缺失。添加前先按项目名查重，并核对新条目的分类 ID 与预期位置。</p>
+<p><b>维护入口</b>以 skills.json 为原清单来源。<code>gen-readme.js</code> 会重写 README 的分类区，仅保留「快速使用」起的内容。<code>sync-skills.js</code> 和 <code>sync-skills.ps1</code> 管仓库，<code>archive-websites.js</code> 管网页快照。</p>
+<h3 style="margin-top:18px">收藏有变化，怎样更新这里？</h3>
+<p>在仓库根目录运行一次下面的命令，再刷新页面。只更新这份 HTML，无需联网，也不会安装或同步技能。</p>
+<pre><code>node scripts/refresh-guide.js</code></pre>
+<p>新技能按文件夹名或清单名加入。新增或换过内容的快照列为「待核验」。移动文件后优先按唯一内容匹配，无法确定时请按新目录搜索。请保留本页，中文用途和快捷入口都保存在这里。</p>
+<button class="switch" data-page="manage">查看清单与脚本位置 →</button>
+</section>
+</div>
+<section id="catalog" aria-labelledby="listTitle">
+<div class="barline">
+<div class="title"><h2 id="listTitle">按用途找技能</h2><span id="count" aria-live="polite"></span></div>
+<button class="switch" id="mode" data-page="extra">其他版本与样例 →</button>
+</div>
+<div class="filters" id="chips" role="group" aria-label="筛选条目"></div>
+<div class="notice" id="refnote" hidden><b>先看截图。</b><!-- refresh:ref -->本机有 15 组网页文件，9 组有内容，6 组异常。<button data-filter="异常归档">看 6 组异常</button><!-- /refresh:ref -->MHTML 可能只提供下载，离线交互不保证完整。</div>
+<div class="notice" id="extranote" hidden>impeccable 通读优先找 plugin 版，使用时再选客户端。HyperFrames 同内容的文件先读 .agents，短视频广告原型先看 output 下的说明。</div>
+<div class="notice" id="searchnote" hidden>异常归档仅保留错误页、验证页或空白页。先看条目标记和截图。</div>
+<div class="content" id="results">
+<!-- 每条一行。skill 是常用技能，extra 是其他路径，ref 是资料，index 仅在原清单，manage 是管理文件。只用相对链接，文字和属性须转义。 -->
+<ul id="items"><!-- refresh:items -->
+<li data-view="skill" data-cat="网页界面" data-kind="合集子技能" data-keys="网页设计 网站设计 ui 前端 网站 建站 首页 设计网页 HTML CSS 界面 着陆页 ui" data-pin="screen" data-sum="10d97200bb34d02465b0984a815bb85da52a3c08b5e2e42e4d5ee60b1a78a78d"><a href="./frontend/garden-skills/skills/web-design-engineer/SKILL.md">设计网页</a><span>从零做落地页，或重新设计现有网页。</span></li>
+<li data-view="skill" data-cat="网页界面" data-kind="独立技能" data-keys="网页设计 ui 前端 美化 设计网页 审美 适配 设计 品味" data-sum="54cb86ff8579e5f62b0918439c1835cd4265a8b9038ac1f519a927ce1a819388"><a href="./frontend/impeccable/plugin/skills/impeccable/SKILL.md">精修现有界面</a><span>检查排版、配色和交互。先读通用插件版。</span></li>
+<li data-view="skill" data-cat="网页界面" data-kind="独立技能" data-keys="design-taste-frontend UI 前端 审美 网站 品味" data-sum="dfd1190acb78995c35294bc8bdd36aa14ce54aee9b0707ce9d6d12524209721f"><a href="./frontend/taste-skill/skills/taste-skill/SKILL.md">提升页面设计感</a><span>给布局、字体和细节定风格。</span></li>
+<li data-view="skill" data-cat="网页界面" data-kind="独立技能" data-keys="ui 质量 检查 评审 审美" data-sum="25a1ff92d925b2389e8409f42fb8ad7e033fceca8b5d1f07ed4ca4c28da53dc3"><a href="./frontend/hallmark/skills/hallmark/SKILL.md">评估前端设计</a><span>找出页面里值得优先优化的地方。</span></li>
+<li data-view="skill" data-cat="网页界面" data-kind="独立技能" data-keys="花叔 华书 UI PPT PPTX App 小红书 设计网页 html" data-sum="eee01a5aeded400d65d4a8797af50f18fd1c2f661c5d032561a299681c9e422a"><a href="./design/huashu-design/SKILL.md">画产品原型</a><span>做交互原型、信息图或演示稿。</span></li>
+<li data-view="skill" data-cat="网页界面" data-kind="插件技能" data-keys="meta UI 前端 组件库" data-sum="eb9e9b35764981dce9d72e665d168cc1ec71f372c06c5a761cfe179cb3d3333a"><a href="./frontend/astryx/plugins/astryx/skills/astryx/SKILL.md">查界面组件</a><span>用 Astryx 设计系统统一页面组件。</span></li>
+<li data-view="skill" data-cat="图像封面" data-kind="独立技能" data-keys="封面设计 设计海报 缩略图 做海报 cover 乔木" data-pin="image" data-sum="b862d1ca4bfc4fbea61ddcce34dd2c04731dae934ae63dc3909ddffd201545c0"><a href="./design/qiaomu-mondo-poster-design/SKILL.md">做封面海报</a><span>找 Mondo 风格的海报构图和视频封面。</span></li>
+<li data-view="skill" data-cat="图像封面" data-kind="合集子技能" data-keys="图像 画图 GPT Image 图片生成 AI绘画 生图 修图" data-sum="17b83bc0e8d48d3ccc2913eb5a7173f1cdd94621d31ffa309b21b2c46bcd1e90"><a href="./frontend/garden-skills/skills/gpt-image-2/SKILL.md">生成或修改图片</a><span>用文字生图，或基于参考图改图。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集主入口" data-keys="视频制作 做视频 生成视频 做动效 渲染 剪辑 HTML 动画" data-pin="movie" data-sum="6c67ce2bea9d0078b80aeebbf9fdf10f261b541d4e18d04eef9622db81aa9c8e"><a href="./ae/hyperframes/skills/hyperframes/SKILL.md">制作视频</a><span>先读制作流程，再找素材、编辑和渲染工具。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="视频制作 做视频 做动效 动画 口播 宣传片 motion logo" data-sum="dabaef5278f2e3ba5e9a7377e9c0dbca4f271b58ad3c8e0108df646426db84ba"><a href="./frontend/garden-skills/skills/motion-showreel/SKILL.md">制作动效短片</a><span>做产品演示、片头或动态排版，输出 MP4。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="PPT 视频演示 配音 幻灯片 讲解" data-sum="39ff4dad3b096bcb7898f4ec286a944f4f0946c223c79d26faccf694305d827d"><a href="./frontend/garden-skills/skills/web-video-presentation/SKILL.md">把口播稿做成演示</a><span>将文章或口播改成可点击翻页的网页演示。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="语义动效 字幕 剪辑 鸡毛" data-sum="286b37f32d132dec636ccca13225a43b227006ce396c6ac4f901d7c81c77f1c4"><a href="./ae/creator-resources/skills/remotion-semantic-effects/SKILL.md">为口播配动效</a><span>跟着文案含义安排字幕和画面变化。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="自研" data-keys="发视频 短视频 运营 SOP" data-sum="ec28728fd7e7e37dbae9dd0f3d5025b0ebe7dd7aff18bb86fa15b6d850eba061"><a href="./custom/video-publish-workflow/SKILL.md">检查视频发布流程</a><span>从发布前自检到发布后评论区运营。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="配乐 音频 BGM 素材" data-sum="4342c0a974e30faf53319ae66650b5aec0e2f4d69dbf9d79e8ee7cc13a60f11a"><a href="./ae/hyperframes/skills/media-use/SKILL.md">找音视频素材</a><span>为视频挑选音乐、音效、图片或图标。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="设计 UI 视频" data-sum="af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab"><a href="./ae/hyperframes/skills/figma/SKILL.md">把 Figma 设计放进视频</a><span>导入设计稿素材与品牌组件。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="PPT 演示 slides" data-sum="d6f1cc17e75d86614ef55e9c06fa61df34080de92f77992c0a889edd54e89c27"><a href="./ae/hyperframes/skills/slideshow/SKILL.md">制作幻灯片</a><span>构建能现场翻页、逐步展示的演示文稿。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="参考片 样片 风格采样" data-sum="e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"><a href="./ae/hyperframes/skills/style-sampling/SKILL.md">延续已有视频风格</a><span>按参考风格制作下一期。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="转换 迁移 视频代码" data-sum="f023772845aefbf83ba688082fca5eb41531ee3e363f97ba873d7570a7bc34cd"><a href="./ae/hyperframes/skills/remotion-to-hyperframes/SKILL.md">迁移 Remotion 项目</a><span>把已有项目带入 HyperFrames。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="复刻 拆片 分镜 剪辑" data-sum="9038cadd1a7b4090f990588498106ca9eb3ca9424df93eb3f9e414d2dae5c0d7"><a href="./ae/hyperframes/skills/reverse-any-video/SKILL.md">拆解参考视频</a><span>分析样片并重建可编辑的视频项目。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="模板 素材 区块" data-sum="dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09"><a href="./ae/hyperframes/skills/hyperframes-registry/SKILL.md">查视频组件库</a><span>找可编辑的动效区块和组件。</span></li>
+<li data-view="skill" data-cat="视频动效" data-kind="合集子技能" data-keys="CLI 渲染" data-sum="f9666e4c9e23908cb0d3c52c4f712bf5b74b46769a486aecbd072a79781b784a"><a href="./ae/hyperframes/skills/hyperframes-cli/SKILL.md">查视频命令行工具</a><span>了解时间线、预览和渲染操作。</span></li>
+<li data-view="skill" data-cat="写作选题" data-kind="合集子技能" data-keys="卡兹克 写文章 写作 写稿子 文案" data-pin="pen" data-sum="8bc493fc098224827d5e694def6a25e3bac9647f74bdcd5b8937d1611de7e0d2"><a href="./writing/khazix-skills/khazix-writer/SKILL.md">写公众号长文</a><span>从素材起稿，也可以续写、扩写。</span></li>
+<li data-view="skill" data-cat="写作选题" data-kind="独立技能" data-keys="去AI味 去 AI 味 去除ai味 降ai 润色 改稿 口语化 人味 卡兹克 文案" data-pin="edit" data-sum="a34f487817a5036a76ed181aea8f36ebe628a8bbb816abfdd628241d937cf626"><a href="./writing/human-writing/human-writing/SKILL.md">去掉 AI 味</a><span>改掉中文里的套话、报告腔和生硬表达。</span></li>
+<li data-view="skill" data-cat="写作选题" data-kind="自研" data-keys="爆款 写作 内容创作 文案 SOP" data-sum="3f4c0d613f66690ec5c846b5d336de0257779d71fe13a221d1b0166ed82d27fb"><a href="./custom/content-creation-system/SKILL.md">从素材找选题</a><span>梳理素材，包装选题并检查内容。</span></li>
+<li data-view="skill" data-cat="写作选题" data-kind="合集子技能" data-keys="美化 长图 HTML 图文 PDF 设计 文章排版" data-sum="8b5603ce907a1ca25c1854ad4534defa64cc86bc925b13ac6b9f4c67862cb455"><a href="./frontend/garden-skills/skills/beautiful-article/SKILL.md">给文章排版</a><span>把现有素材排成可离线阅读的网页文章。</span></li>
+<li data-view="skill" data-cat="写作选题" data-kind="合集子技能" data-keys="横纵分析 研究 卡兹克" data-sum="1a55a5b4a9d9a1e9f3e7c3563a66b7063ab0fe9d91186dd941f17aef64459601"><a href="./writing/khazix-skills/hv-analysis/SKILL.md">横纵对比研究</a><span>比较发展历程和竞品，为深度文章做调研。</span></li>
+<li data-view="skill" data-cat="写作选题" data-kind="合集子技能" data-keys="新闻 AI日报 卡兹克 热点" data-sum="dfa82adb48d5f1959485b41eeb7b3be0a2d5c7217c9cc815349353932b629630"><a href="./writing/khazix-skills/aihot/SKILL.md">找 AI 热点</a><span>从 AI 资讯和日报里找话题。</span></li>
+<li data-view="skill" data-cat="知识工具" data-kind="自研" data-keys="写技能 创建技能 做技能 自研 元技能 模板 SOP" data-pin="puzzle" data-sum="bbf9eae013e20c4a579eccc1a922a4efc71d17eae1a5b46e84cefe1317821230"><a href="./custom/skill-creator/SKILL.md">创建新技能</a><span>从需求梳理到编写、迭代 SKILL.md。</span></li>
+<li data-view="skill" data-cat="知识工具" data-kind="独立技能" data-keys="元技能 行业 大师 短视频 广告 千川" data-sum="3bf011a3dd83094ccdf70f22afc182577afa0d5ad03479b52ffee370987dae59"><a href="./ae/master-skill/SKILL.md">提炼行业方法</a><span>先看方法本身，短视频广告案例在「原型」里。</span></li>
+<li data-view="skill" data-cat="知识工具" data-kind="合集子技能" data-keys="本地搜索 知识管理 问答 RAG PDF" data-sum="d6b44f480b9a9b23c268fd12c8104d968d3ceb637e218d01b03ea4db2a5ec5e2"><a href="./frontend/garden-skills/skills/kb-retriever/SKILL.md">检索本地知识库</a><span>在一组文档中查资料、回答问题。</span></li>
+<li data-view="skill" data-cat="知识工具" data-kind="合集子技能" data-keys="鸡毛 决策 讨论" data-sum="8fd191dda66bb8dc0ff1ee969c84f017c0f14318ec9df826bb90c2c7c33376bf"><a href="./ae/creator-resources/skills/life-decision-roundtable/SKILL.md">组织四人圆桌</a><span>从多个视角讨论人生决策。</span></li>
+<li data-view="skill" data-cat="知识工具" data-kind="合集子技能" data-keys="目标拆分 goal 卡兹克" data-sum="cab1f7997c251d8ee28e1b39d449abec55f5996594c34e94e56f04e2b2ae3d1a"><a href="./writing/khazix-skills/leader/SKILL.md">拆解目标任务</a><span>把一句话的想法细化成任务书。</span></li>
+<li data-view="skill" data-cat="知识工具" data-kind="合集子技能" data-keys="收尾 整理仓库 记忆 卡兹克" data-sum="2d5b6fbca41b76d8473a21c9c898ef9b6a1cab42fb5b9021fe6e162cad5d046e"><a href="./writing/khazix-skills/neat-freak/SKILL.md">整理项目文档</a><span>在收尾时核对文档、项目规则和现状。</span></li>
+<li data-view="skill" data-cat="知识工具" data-kind="合集子技能" data-keys="空间 文件清理 存储 磁盘 卡兹克" data-sum="6b4d9c67089bcd61016628752eea1503a66660734061805420149b2ddd5b46bd"><a href="./writing/khazix-skills/storage-analyzer/SKILL.md">分析磁盘占用</a><span>找出哪些文件和目录占用空间。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="内部技能" data-keys="视频 HyperFrames" data-sum="95edff863c75088bb9f603790fb9991e5ef1a2b1887ecff04e499031c7e46655"><a href="./ae/hyperframes/.agents/skills/captions-overlay/SKILL.md">字幕叠加 · .agents</a><span>这组同名文件先看 .agents 版。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="内部技能" data-keys="视频 HyperFrames" data-sum="b0626741e60f7a296a1f1c4f4f5205920e24e6b12c7c7f8738b82f8ff9f917a2"><a href="./ae/hyperframes/.agents/skills/changelog-video/SKILL.md">更新日志视频 · .agents</a><span>这组同名文件先看 .agents 版。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="内部技能" data-keys="视频 HyperFrames" data-sum="c97df202caea16949a54afdcbc7007c60063028f73bb56ffeaec630ccb0d5145"><a href="./ae/hyperframes/.agents/skills/cut-the-curve/SKILL.md">转场节奏 · .agents</a><span>这组同名文件先看 .agents 版。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="内部技能" data-keys="视频 HyperFrames" data-sum="d4d20aa33a57784154ffe55b83424037842269e59cc1e821c1b18bd541877142"><a href="./ae/hyperframes/.agents/skills/motion-doctrine/SKILL.md">动效原则 · .agents</a><span>这组同名文件先看 .agents 版。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="内部技能" data-keys="视频 HyperFrames" data-sum="a176b1f251c37908a3a4dc88c76fb389b100a33447b7d2743e4c9acc08a252fe"><a href="./ae/hyperframes/.agents/skills/oversized-cursor/SKILL.md">大号光标 · .agents</a><span>这组同名文件先看 .agents 版。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="内部技能" data-keys="视频 HyperFrames" data-sum="c5aa27c6d6c088fa0bec2941692927975dcd382bc568f6f0ba8518e049e092fe"><a href="./ae/hyperframes/.agents/skills/seam-craft/SKILL.md">镜头衔接 · .agents</a><span>这组同名文件先看 .agents 版。</span></li>
+<li data-view="extra" data-cat="动效区块" data-kind="组件" data-keys="视频 动效" data-sum="18aad41c4b11e0dc1470905fc7f10ac626d223d385590c001eb4e45c3102aca5"><a href="./ae/hyperframes/registry/blocks/canopy-part-title/SKILL.md">章节标题</a><span>HyperFrames 区块说明。</span></li>
+<li data-view="extra" data-cat="动效区块" data-kind="组件" data-keys="视频 动效" data-sum="bb7e3a5c20ec318693ac373b18391069e583e87846b517f5937fd8d24edc5693"><a href="./ae/hyperframes/registry/blocks/code-slice-hero/SKILL.md">代码展示</a><span>HyperFrames 区块说明。</span></li>
+<li data-view="extra" data-cat="动效区块" data-kind="组件" data-keys="视频 动效" data-sum="bbc4e4433f881dc2ba8f201cd5741d0d8c022475ba580588a510621f5b3608cd"><a href="./ae/hyperframes/registry/blocks/cuboid-carousel/SKILL.md">立方体轮播</a><span>HyperFrames 区块说明。</span></li>
+<li data-view="extra" data-cat="动效区块" data-kind="组件" data-keys="视频 动效" data-sum="01a748391fa87ffc9b5e077dcfc4d279fa7b4f04e24bf35b1f65f65703096cb6"><a href="./ae/hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md">环绕镜头</a><span>HyperFrames 区块说明。</span></li>
+<li data-view="extra" data-cat="动效区块" data-kind="组件" data-keys="视频 动效" data-sum="61fcc53af784e711128a34ad56dd5537b8535e8dcda1b024e10251836ec8585f"><a href="./ae/hyperframes/registry/blocks/glass-shard-title/SKILL.md">玻璃碎片标题</a><span>HyperFrames 区块说明。</span></li>
+<li data-view="extra" data-cat="动效区块" data-kind="组件" data-keys="视频 动效" data-sum="13f6c7ec21ed5a45c7067243c116616e4dca153cd7a190878e5603be66677440"><a href="./ae/hyperframes/registry/blocks/orbit-card/SKILL.md">环绕卡片</a><span>HyperFrames 区块说明。</span></li>
+<li data-view="extra" data-cat="动效区块" data-kind="组件" data-keys="视频 动效" data-sum="dd25373ef29288d6484770a0e040095645c3b197428db772e1ce6fa0f3180b8b"><a href="./ae/hyperframes/registry/blocks/wireframe-portal-title/SKILL.md">线框标题</a><span>HyperFrames 区块说明。</span></li>
+<li data-view="extra" data-cat="广告原型" data-kind="原型入口" data-keys="short-video-ads-master 千川" data-sum="5aea1b7f8d308338e029bf76b1f6564f125cf2774eea0381d1a25616abce5782"><a href="./ae/master-skill/prototypes/short-video-ads-master/output/SKILL.md">短视频广告投放</a><span>先读 short-video-ads-master，再看细分视角。</span></li>
+<li data-view="extra" data-cat="广告原型" data-kind="同内容副本" data-keys="短视频 广告 dong-yuhui-dongfangzhenxuan-perspective" data-sum="9668c6fc284172f765163b097a6826e1203faf2034d7296e43dabe9f7e8d64d1"><a href="./ae/master-skill/prototypes/short-video-ads-master/output/sub-skills/dong-yuhui-dongfangzhenxuan/SKILL.md">董宇辉与东方甄选</a><span>与原型下的 sub-skills 同内容。</span></li>
+<li data-view="extra" data-cat="广告原型" data-kind="同内容副本" data-keys="短视频 广告 juliang-qianchuan-official-perspective" data-sum="bd35fa825add8d960f5e0714000c7e2890e2cc63abc076a953b9388479e8619f"><a href="./ae/master-skill/prototypes/short-video-ads-master/output/sub-skills/juliang-qianchuan-official/SKILL.md">巨量千川</a><span>与原型下的 sub-skills 同内容。</span></li>
+<li data-view="extra" data-cat="广告原型" data-kind="同内容副本" data-keys="短视频 广告 luo-yonghao-jiaopengyou-perspective" data-sum="a7f20193124aa88532134be5f0d3915ede21b0d2ced46952c71b622252f27c10"><a href="./ae/master-skill/prototypes/short-video-ads-master/output/sub-skills/luo-yonghao-jiaopengyou/SKILL.md">罗永浩与交个朋友</a><span>与原型下的 sub-skills 同内容。</span></li>
+<li data-view="extra" data-cat="广告原型" data-kind="原型子项" data-keys="短视频 广告 dong-yuhui-dongfangzhenxuan-perspective" data-sum="9668c6fc284172f765163b097a6826e1203faf2034d7296e43dabe9f7e8d64d1"><a href="./ae/master-skill/prototypes/short-video-ads-master/sub-skills/dong-yuhui-dongfangzhenxuan/SKILL.md">董宇辉与东方甄选</a><span>优先看原型目录的 sub-skills。</span></li>
+<li data-view="extra" data-cat="广告原型" data-kind="原型子项" data-keys="短视频 广告 juliang-qianchuan-official-perspective" data-sum="bd35fa825add8d960f5e0714000c7e2890e2cc63abc076a953b9388479e8619f"><a href="./ae/master-skill/prototypes/short-video-ads-master/sub-skills/juliang-qianchuan-official/SKILL.md">巨量千川</a><span>优先看原型目录的 sub-skills。</span></li>
+<li data-view="extra" data-cat="广告原型" data-kind="原型子项" data-keys="短视频 广告 luo-yonghao-jiaopengyou-perspective" data-sum="a7f20193124aa88532134be5f0d3915ede21b0d2ced46952c71b622252f27c10"><a href="./ae/master-skill/prototypes/short-video-ads-master/sub-skills/luo-yonghao-jiaopengyou/SKILL.md">罗永浩与交个朋友</a><span>优先看原型目录的 sub-skills。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="6eb4b20e32aa9f9afbb137588acb2891549d04197271fadb9457c48a6ce36b51"><a href="./frontend/impeccable/.agent/skills/impeccable/SKILL.md">界面精修 · .agent</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="dd42ccc82a6ca4e2b1fee0f98584451e232a5e8b388c2b2b4476e4ad480311ea"><a href="./frontend/impeccable/.agents/skills/impeccable/SKILL.md">界面精修 · .agents</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="827f0af0aaa4d2e737b78b18ed4c6f3c0f351c4bb7c2988adefff1fab1a5095a"><a href="./frontend/impeccable/.cursor/skills/impeccable/SKILL.md">界面精修 · .cursor</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="3f67d4e44d8768b5544bbb096eb2cd04eff7bfbcb051c98d0f643f5ceb91ab52"><a href="./frontend/impeccable/.devin/skills/impeccable/SKILL.md">界面精修 · .devin</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="3676a91aad20671064880013b6cb23191c89051f0067c12313b7f3e462fac952"><a href="./frontend/impeccable/.dsh/skills/impeccable/SKILL.md">界面精修 · .dsh</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="a0a9260a3ea19d301bfbc574322a47b483c8dc59cd38e286ed5e82cb89793d5b"><a href="./frontend/impeccable/.gemini/skills/impeccable/SKILL.md">界面精修 · .gemini</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="b120f37c62ea9e5851445cb484cab3af074e19b7e823bb0400ce42549ac1231a"><a href="./frontend/impeccable/.github/skills/impeccable/SKILL.md">界面精修 · .github</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="3f34b26d541b55092ada01a6ad8f94eb47a7df7ddcf01744535b70e84d3300de"><a href="./frontend/impeccable/.grok/skills/impeccable/SKILL.md">界面精修 · .grok</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="0f0b0cbb770079ab51d0fcec43248b6464052e82dd824b301dc185eac48aef57"><a href="./frontend/impeccable/.hermes/skills/impeccable/SKILL.md">界面精修 · .hermes</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="d1e3eae5c84ac8247d761d4bdc890ec01b3c5a5f653d210cca0b37b96f2e1b85"><a href="./frontend/impeccable/.kiro/skills/impeccable/SKILL.md">界面精修 · .kiro</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="ed7433f47e676105a9d7e40d70ecf0ac7ca978cc31508689ac248bb1b030d61c"><a href="./frontend/impeccable/.omp/skills/impeccable/SKILL.md">界面精修 · .omp</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="0bdcebdec85863420405a14c09da710e390a21428b59136d0bd6aeba775463ee"><a href="./frontend/impeccable/.opencode/skills/impeccable/SKILL.md">界面精修 · .opencode</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="ff68e373bff5a91794c36b9575251dd17bac69e7fd7fade39f60d15c4d3533f3"><a href="./frontend/impeccable/.pi/skills/impeccable/SKILL.md">界面精修 · .pi</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="3c42a4b01d9b9ec13236e48826aca62ea1216cab68bae425de436883e6ad3751"><a href="./frontend/impeccable/.qoder/skills/impeccable/SKILL.md">界面精修 · .qoder</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="18e5eaf86960ad9d8251bd16de388c4d42cffe87cdf085238e832c47a7182fad"><a href="./frontend/impeccable/.rovodev/skills/impeccable/SKILL.md">界面精修 · .rovodev</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="8d05c71c2c61e17b8c5899a19d71096f07c27fa021402efe05a214364117af90"><a href="./frontend/impeccable/.trae-cn/skills/impeccable/SKILL.md">界面精修 · .trae-cn</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="7ef4bd391b26467c21472c469fd11790244ee65601e4bb88d35572c09bcf2bdb"><a href="./frontend/impeccable/.trae/skills/impeccable/SKILL.md">界面精修 · .trae</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="35f550b1d57052593732924a3e98174d790d1f399b32f80de9f7ef7f4f07c196"><a href="./frontend/impeccable/.veto/skills/impeccable/SKILL.md">界面精修 · .veto</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="8d199dc9f6d5c156f9212dcfa41b19b17d90e1870507fd6be8f0794c8dfa04e5"><a href="./frontend/impeccable/.vibe/skills/impeccable/SKILL.md">界面精修 · .vibe</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="a1ea509d8e4073410a8cc0dc807117c36386ab2aace981c922b18521279509c1"><a href="./frontend/impeccable/cursor-plugin/skills/impeccable/SKILL.md">界面精修 · cursor-plugin</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="同内容副本" data-keys="视频 HyperFrames" data-sum="95edff863c75088bb9f603790fb9991e5ef1a2b1887ecff04e499031c7e46655"><a href="./ae/hyperframes/.claude/skills/captions-overlay/SKILL.md">字幕叠加 · .claude</a><span>与 .agents 同内容。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="同内容副本" data-keys="视频 HyperFrames" data-sum="b0626741e60f7a296a1f1c4f4f5205920e24e6b12c7c7f8738b82f8ff9f917a2"><a href="./ae/hyperframes/.claude/skills/changelog-video/SKILL.md">更新日志视频 · .claude</a><span>与 .agents 同内容。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="同内容副本" data-keys="视频 HyperFrames" data-sum="c97df202caea16949a54afdcbc7007c60063028f73bb56ffeaec630ccb0d5145"><a href="./ae/hyperframes/.claude/skills/cut-the-curve/SKILL.md">转场节奏 · .claude</a><span>与 .agents 同内容。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="同内容副本" data-keys="视频 HyperFrames" data-sum="d4d20aa33a57784154ffe55b83424037842269e59cc1e821c1b18bd541877142"><a href="./ae/hyperframes/.claude/skills/motion-doctrine/SKILL.md">动效原则 · .claude</a><span>与 .agents 同内容。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="同内容副本" data-keys="视频 HyperFrames" data-sum="a176b1f251c37908a3a4dc88c76fb389b100a33447b7d2743e4c9acc08a252fe"><a href="./ae/hyperframes/.claude/skills/oversized-cursor/SKILL.md">大号光标 · .claude</a><span>与 .agents 同内容。</span></li>
+<li data-view="extra" data-cat="内部技能" data-kind="同内容副本" data-keys="视频 HyperFrames" data-sum="c5aa27c6d6c088fa0bec2941692927975dcd382bc568f6f0ba8518e049e092fe"><a href="./ae/hyperframes/.claude/skills/seam-craft/SKILL.md">镜头衔接 · .claude</a><span>与 .agents 同内容。</span></li>
+<li data-view="extra" data-cat="客户端适配" data-kind="适配版" data-keys="UI 设计 前端" data-sum="55930d2a7d3de97e4895989b3896869c1d6cc55db29bea4efb0f74cf759b81c7"><a href="./frontend/impeccable/.claude/skills/impeccable/SKILL.md">界面精修 · .claude</a><span>按使用的客户端选版本。一般阅读先看 plugin。</span></li>
+<li data-view="extra" data-cat="测试样例" data-kind="测试样例" data-sum="283249cb20387bf3a3f3181e5f12334ede54df59d076887bff31bd3976443aaf"><a href="./ae/hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md">测试用例 · registry-pinned-command</a><span>仅用于项目自身测试。</span></li>
+<li data-view="extra" data-cat="测试样例" data-kind="测试样例" data-sum="fe49e5b9a0ed134b613531d65011351b986d0ddeb3c8021f644b24bd21d38547"><a href="./frontend/impeccable/tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md">测试用例 · impeccable</a><span>仅用于项目自身测试。</span></li>
+<li data-view="extra" data-cat="测试样例" data-kind="测试样例" data-sum="fe49e5b9a0ed134b613531d65011351b986d0ddeb3c8021f644b24bd21d38547"><a href="./frontend/impeccable/tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md">测试用例 · impeccable</a><span>仅用于项目自身测试。</span></li>
+<li data-view="extra" data-cat="测试样例" data-kind="测试样例" data-sum="4cde685f70c2851d74b5521cefec477756e332e8f3974da53c7a59f858a2a484"><a href="./frontend/impeccable/tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md">测试用例 · audit</a><span>仅用于项目自身测试。</span></li>
+<li data-view="extra" data-cat="测试样例" data-kind="测试样例" data-sum="fe49e5b9a0ed134b613531d65011351b986d0ddeb3c8021f644b24bd21d38547"><a href="./frontend/impeccable/tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md">测试用例 · impeccable</a><span>仅用于项目自身测试。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="6928c023ad3856ad502b38f8f5fc86db2df07ca80ea391ff6f37c2e8fcc8407a"><a href="./snapshots/cruip.png">找落地页模板 · Cruip</a><a href="./snapshots/cruip.mhtml" class="archive">归档</a><span>Tailwind CSS · 前端网页与产品首页</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="0e4cc5e6b28fe269ac7745ff36dea1c1fe706a10e92b220e610804fb3b515b1e"><a href="./snapshots/vibe-%E8%AF%8D%E6%B1%87.png">查界面设计词汇 · Vibe 词汇</a><a href="./snapshots/vibe-%E8%AF%8D%E6%B1%87.mhtml" class="archive">归档</a><span>描述配色、布局与交互的提示词。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="08d3da0eb6657f97a58572570ecdee16c2c350e4fd49ec70a88d26f4fa48bdce"><a href="./snapshots/ux-fundamentals-and-principles.png">读用户体验基础 · UX Fundamentals and Principles</a><a href="./snapshots/ux-fundamentals-and-principles.mhtml" class="archive">归档</a><span>学习 UX 设计原则。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="54204784fcf94a3212bb3f70be62fbd2c2ec71360eff677fdfce89f8fa84c059"><a href="./snapshots/denotes.png">看网页设计笔记 · Denotes</a><a href="./snapshots/denotes.mhtml" class="archive">归档</a><span>前端与设计参考。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="f4842f5aafa7f2539f675e2de8ffa3aa55a36963b4cb07a1355d56f4b869b07d"><a href="./snapshots/topinspo.png">找网页灵感 · Topinspo</a><a href="./snapshots/topinspo.mhtml" class="archive">归档</a><span>浏览界面与作品参考。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="1e0a04b8aa09f7d039adbc70b2c7e0d91b50cbd4a7ea924cb7762ed64a59d31a"><a href="./snapshots/wall-of-icons-icon-museum.png">逛图标墙 · Wall of Icons - Icon Museum</a><a href="./snapshots/wall-of-icons-icon-museum.mhtml" class="archive">归档</a><span>图标设计与风格参考。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="a76c84e9ab9fe7249de467ecb515410a9f1a74db3de7a81979dce83dc12fcd58"><a href="./snapshots/dinggao.png">看液态玻璃动效 · Dinggao</a><a href="./snapshots/dinggao.mhtml" class="archive">归档</a><span>WebGL 与界面动画参考。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="b7110370cab3fa84451a2d4b8e8f8a20f2eacd70fccc0f047e3bb851580d7e1b"><a href="./snapshots/snappa.png">找社交媒体封面 · Snappa</a><a href="./snapshots/snappa.mhtml" class="archive">归档</a><span>平面设计与社交媒体配图。</span></li>
+<li data-view="ref" data-cat="网页截图" data-kind="网页快照" data-keys="网站 截图 存档 快照 mhtml 网页" data-sum="ce658c503b97e0a1454b6551ffb0d0049b550cedf3abbfb188ded46f44ac776e"><a href="./snapshots/opentempl.png">找平面模板 · OpenTempl</a><a href="./snapshots/opentempl.mhtml" class="archive">归档</a><span>海报与封面设计资源。</span></li>
+<li data-view="ref" data-cat="异常归档" data-kind="归档异常" data-keys="网站 截图 存档 快照 mhtml 网页 失效" data-sum="a0e1a89a7c5c2e016b3638b2f74585bad5ae1cf250df223e1d8214087d4127ef"><a href="./snapshots/behance-youtube-thumbnail.png">找视频缩略图 · Behance - YouTube Thumbnail</a><a href="./snapshots/behance-youtube-thumbnail.mhtml" class="archive">归档</a><span>HTTP 400 错误页。</span></li>
+<li data-view="ref" data-cat="异常归档" data-kind="归档异常" data-keys="网站 截图 存档 快照 mhtml 网页 失效" data-sum="b5fff64185b531ec86477edd4b345f43d079e5fe2e3c4fc46b89e4e8bf3731c8"><a href="./snapshots/dribbble-thumbnail.png">找封面灵感 · Dribbble - Thumbnail</a><a href="./snapshots/dribbble-thumbnail.mhtml" class="archive">归档</a><span>截图空白，归档未见正文。</span></li>
+<li data-view="ref" data-cat="异常归档" data-kind="归档异常" data-keys="网站 截图 存档 快照 mhtml 网页 失效" data-sum="dbee41b1fd26ba33c72ee8352a98eeb0815aecf1a498e7c1ebb7df586cf018b4"><a href="./snapshots/adobe-express-youtube-thumbnail-maker.png">做视频封面 · Adobe Express - YouTube Thumbnail Maker</a><a href="./snapshots/adobe-express-youtube-thumbnail-maker.mhtml" class="archive">归档</a><span>访问被拒绝。</span></li>
+<li data-view="ref" data-cat="异常归档" data-kind="归档异常" data-keys="网站 截图 存档 快照 mhtml 网页 失效" data-sum="09d92e31623f0a7b7e6667e711c5614e94a8f0243f459aea538747c29778c1e3"><a href="./snapshots/recapo-ai.png">参考图生图 · Recapo.ai</a><a href="./snapshots/recapo-ai.mhtml" class="archive">归档</a><span>服务器错误 521。</span></li>
+<li data-view="ref" data-cat="异常归档" data-kind="归档异常" data-keys="网站 截图 存档 快照 mhtml 网页 失效" data-sum="2a298503df391414a4aea0b613d1980d8a51070a0a2655a3b73360c04987d55e"><a href="./snapshots/densancar-x-post.png">看界面设计分享 · densancar X Post</a><a href="./snapshots/densancar-x-post.mhtml" class="archive">归档</a><span>X 帖子返回 HTTP 403。</span></li>
+<li data-view="ref" data-cat="异常归档" data-kind="归档异常" data-keys="网站 截图 存档 快照 mhtml 网页 失效" data-sum="0235dc3f02ac5e37c892d83e5ecb33ce4c9dc30c39aaf3c30c3897051fabf57b"><a href="./snapshots/motion-array.png">找视频素材 · Motion Array</a><a href="./snapshots/motion-array.mhtml" class="archive">归档</a><span>仅保存了安全验证页。</span></li>
+<li data-view="ref" data-cat="教程" data-kind="PDF" data-keys="模型 设置"><a href="./ae/creator-resources/pdf/codex-chinese-model-setup.pdf">Codex 中文模型配置</a></li>
+<li data-view="ref" data-cat="教程" data-kind="PDF" data-keys="数字人 视频"><a href="./ae/creator-resources/pdf/heygen-beginner-guide.pdf">HeyGen 入门</a></li>
+<li data-view="ref" data-cat="教程" data-kind="PDF" data-keys="知识库 提示词"><a href="./ae/creator-resources/pdf/obsidian-second-brain-prompt.pdf">Obsidian 第二大脑</a></li>
+<li data-view="ref" data-cat="教程" data-kind="PDF" data-keys="决策"><a href="./ae/creator-resources/pdf/roundtable-user-guide-v1.4.0.pdf">四人圆桌使用指南</a></li>
+<li data-view="ref" data-cat="教程" data-kind="使用说明"><a href="./ae/creator-resources/skills/life-decision-roundtable/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md">四人圆桌使用说明</a></li>
+<li data-view="ref" data-cat="压缩包" data-kind="ZIP" data-keys="下载 附件"><a href="./ae/creator-resources/downloads/life-decision-roundtable-v1.4.0.zip">四人圆桌压缩包</a><span>仅列出文件，未解压。</span></li>
+<li data-view="ref" data-cat="教程" data-kind="使用说明"><a href="./ae/creator-resources/skills/remotion-semantic-effects/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md">语义动效使用说明</a></li>
+<li data-view="ref" data-cat="压缩包" data-kind="ZIP" data-keys="下载 附件"><a href="./ae/creator-resources/downloads/remotion-semantic-effects-public-v1.0.0.zip">语义动效压缩包</a><span>仅列出文件，未解压。</span></li>
+<li data-view="ref" data-cat="素材" data-kind="JPG" data-keys="灵感 封面 海报 配图 素材 参考图 图片"><a href="./design/references/katy-sol-sticker-lifestyle-ref.jpg">生活方式贴纸参考图</a></li>
+<li data-view="ref" data-cat="素材" data-kind="JPG" data-keys="灵感 封面 海报 配图 素材 参考图 图片"><a href="./design/references/kyoto-weekend-vlog-ref.jpg">京都周末 Vlog参考图</a></li>
+<li data-view="ref" data-cat="素材" data-kind="JPG" data-keys="灵感 封面 海报 配图 素材 参考图 图片"><a href="./design/references/nora-kline-personal-brand-ref.jpg">个人品牌参考图</a></li>
+<li data-view="ref" data-cat="素材" data-kind="JPG" data-keys="灵感 封面 海报 配图 素材 参考图 图片"><a href="./design/references/road-trip-thumbnail-ref.jpg">公路旅行缩略图参考图</a></li>
+<li data-view="ref" data-cat="素材" data-kind="JPG" data-keys="灵感 封面 海报 配图 素材 参考图 图片"><a href="./design/references/solo-traveling-collage-ref.jpg">独自旅行拼贴参考图</a></li>
+<li data-view="ref" data-cat="素材" data-kind="素材目录" data-keys="设计 参考图 图片"><a href="./design/qiaomu-mondo-poster-design/examples/">海报与专辑封面示例</a></li>
+<li data-view="ref" data-cat="素材" data-kind="素材目录" data-keys="设计 PPT 演示"><a href="./design/huashu-design/demos/">原型与信息图示例</a></li>
+<li data-view="ref" data-cat="素材" data-kind="素材目录" data-keys="图像 设计 动画 封面"><a href="./frontend/garden-skills/dist/imgs/">Garden 合集示例图片</a></li>
+<li data-view="ref" data-cat="素材" data-kind="素材目录" data-keys="视频 素材 模板"><a href="./ae/hyperframes/registry/blocks/">HyperFrames 动效区块</a></li>
+<li data-view="ref" data-cat="提示与模板" data-kind="参考文档" data-keys="提示词 文档 模板"><a href="./custom/prompts/thinking-prompts.md">思考提示词</a></li>
+<li data-view="ref" data-cat="提示与模板" data-kind="参考文档" data-keys="提示词 文档 模板"><a href="./custom/skill-creator/assets/SKILL-template.md">新技能模板</a></li>
+<li data-view="ref" data-cat="提示与模板" data-kind="参考文档" data-keys="提示词 文档 模板"><a href="./custom/skill-creator/references/methodology-and-anti-patterns.md">技能方法与反例</a></li>
+<li data-view="ref" data-cat="提示与模板" data-kind="参考文档" data-keys="提示词 文档 模板"><a href="./frontend/garden-skills/dist/prompts/claude-design-system-prompt.md">Claude 设计系统提示词</a></li>
+<li data-view="ref" data-cat="提示与模板" data-kind="参考文档" data-keys="提示词 文档 模板"><a href="./frontend/impeccable/skill/SKILL.src.md">Impeccable 源模板</a></li>
+<li data-view="index" data-cat="仅清单" data-kind="本机未找到" data-keys="视频 effects 未拉取 未下载 缺少 未同步"><b>自动剪辑 · agent-video-pipeline</b><span>原清单「特效与动效」中有来源链接。</span></li>
+<li data-view="index" data-cat="仅清单" data-kind="本机未找到" data-keys="视频 effects 未拉取 未下载 缺少 未同步"><b>口播动画 · adu-motion-video</b><span>原清单「特效与动效」中有来源链接。</span></li>
+<li data-view="index" data-cat="仅清单" data-kind="本机未找到" data-keys="视频 effects 未拉取 未下载 缺少 未同步"><b>动效模板 · motiontemplates-all</b><span>原清单「特效与动效」中有来源链接。</span></li>
+<li data-view="index" data-cat="仅清单" data-kind="本机未找到" data-keys="视频 effects 未拉取 未下载 缺少 未同步"><b>口播讲解 · video-talkcraft</b><span>原清单「特效与动效」中有来源链接。</span></li>
+<li data-view="index" data-cat="仅清单" data-kind="本机未找到" data-keys="视频 effects 未拉取 未下载 缺少 未同步"><b>产品宣传片 · video-shotcraft</b><span>原清单「特效与动效」中有来源链接。</span></li>
+<li data-view="index" data-cat="仅清单" data-kind="本机未找到" data-keys="视频 effects 未拉取 未下载 缺少 未同步"><b>视频编辑器 · openfilm</b><span>原清单「特效与动效」中有来源链接。</span></li>
+<li data-view="manage" data-cat="管理" data-kind="管理文件"><a href="./README.md">查看原分类清单</a><span>保留来源链接与同步用法。</span></li>
+<li data-view="manage" data-cat="管理" data-kind="管理文件"><a href="./skills.json">核对收藏索引</a><span>收录分类、名称、来源与类型。</span></li>
+<li data-view="manage" data-cat="管理" data-kind="管理文件"><a href="./snapshots/README.md">查看网页快照目录</a><span>含原网址、截图和 MHTML 链接。</span></li>
+<li data-view="manage" data-cat="管理" data-kind="脚本目录" data-keys="sync-skills.js sync-skills.ps1 gen-readme.js archive-websites.js refresh-guide.js"><a href="./scripts/">查看管理脚本</a><span>刷新导航、同步、生成 README 和网页归档。</span></li>
+<li data-view="manage" data-cat="管理" data-kind="脚本目录" data-keys="scaffold-skill.js"><a href="./custom/skill-creator/scripts/">查看技能脚手架目录</a><span>自研技能里的辅助脚本。</span></li>
+<!-- /refresh:items --></ul>
+<button id="more" class="more" hidden>展开</button>
+</div>
+<div class="empty" id="empty" hidden><h3>没找到匹配项</h3><p>试试「网页」「口播」「参考图」或目录名的一部分。</p><button class="switch" data-page="skill">清空搜索，返回找技能</button></div>
+</section>
+<footer class="foot"><span>本页只做导航，未安装或运行技能。文件夹链接可在浏览器中查看。</span><!-- refresh:readme --><a href="./README.md">原始 README ↗</a><!-- /refresh:readme --></footer>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const pages = {
+  skill: ['今天想做什么？','点任务打开本地 SKILL.md，先看它适合做什么。','按用途找技能','技能'],
+  ref: ['想找哪类资料？','从截图、教程、提示词和素材里找参考。','参考资料','资料'],
+  guide: ['清单和文件夹怎么对应？','先按用途找入口，需要维护时再看目录和清单。'],
+  extra: ['查其他版本与样例','按用途优先阅读主入口，需要特定版本时再来这里。','其他路径','其他版本'],
+  manage: ['清单与脚本放在哪？','脚本只提供文件夹链接。','维护入口','管理'],
+  index: ['哪些只有清单记录？','未找到对应仓库、技能文件或网页快照。','仅见于原清单','仅清单'],
+  search: ['搜索全部收藏','同时匹配中文用途、关键词、项目名和相对路径。','匹配结果']
+};
+let page='skill', filter='', expanded=false;
+const query=$('query');
+function el(tag,cls,txt){
+  const item=document.createElement(tag);
+  item.className=cls;
+  item.textContent=txt;
+  return item;
+}
+function anchor(text,path,cls=''){
+  const a=el('a',cls,text);
+  a.setAttribute('href',path);
+  return a;
+}
+function normalize(str){
+  return str.normalize('NFKC').toLowerCase().replace(/\\/g,'/').replace(/^\.\/|[\s_\-·]+/g,'');
+}
+const entries=Array.from($('items').children).filter(row=>!row.hidden).map(row=>{
+  const {view,cat,keys='',kind}=row.dataset;
+  const info=row.querySelector('span');
+  const name=row.firstElementChild;
+  const archive=row.querySelector('.archive');
+  const href=name.getAttribute('href')||'./skills.json';
+  const path=decodeURIComponent(href.slice(2));
+  const folder=href.slice(0,href.lastIndexOf('/')+1);
+  const isFolder=path.endsWith('/');
+  const isSkill=/\/skill\.md$/i.test(path);
+  const title=el('div','label','');
+  title.append(name,el('span','kind',kind));
+  if(isSkill){
+    const id=path.endsWith('/short-video-ads-master/output/SKILL.md')?'short-video-ads-master':path.split('/').at(-2);
+    title.append(el('small','',id));
+  }
+  const detail=el('div','detail',info?.textContent||'');
+  if(view!=='index')detail.append(anchor(path,href,'path'));
+  const actions=el('div','actions','');
+  const label=view==='index'?'看索引':isSkill?'SKILL.md':isFolder?'打开目录':archive?'截图':path.endsWith('.md')?'读文档':path.split('.').at(-1).toUpperCase();
+  const open=anchor(label,href);
+  open.title=path;
+  if(view!=='index')open.setAttribute('aria-label','打开 '+path);
+  actions.append(open);
+  if(archive)actions.append(archive);
+  if(view!=='index'&&!isFolder){
+    const dir=anchor('',folder,'folder');
+    dir.title='所在文件夹 · '+decodeURIComponent(folder);
+    dir.setAttribute('aria-label',dir.title);
+    dir.append(document.querySelector('nav svg').cloneNode(true));
+    dir.querySelector('use').setAttribute('href','#folder');
+    actions.append(dir);
+  }
+  row.replaceChildren(title,detail,actions);
+  const search=[cat,kind,keys,title.textContent,detail.textContent,path,archive?.getAttribute('href')||'',pages[view][3]].join(' ');
+  const later=['归档异常','同内容副本','测试样例'].includes(kind)||cat==='待核验';
+  return {row,view,cat,later,key:normalize(search)};
+});
+document.querySelectorAll('a').forEach(a=>{
+  a.target='_blank';
+  a.rel='noopener noreferrer';
+});
+function matches(){
+  const term=normalize(query.value.trim());
+  if(!term)return entries.filter(e=>e.view===page).sort((a,b)=>Number(a.later)-Number(b.later));
+  const terms=query.value.trim().split(/\s+/).map(normalize).filter(Boolean);
+  const found=entries.filter(e=>e.key.includes(term)||terms.every(t=>e.key.includes(t)));
+  const order=['skill','ref','index','manage','extra'];
+  return found.sort((a,b)=>Number(a.later)-Number(b.later)||order.indexOf(a.view)-order.indexOf(b.view));
+}
+function draw(){
+  const searching=!!normalize(query.value.trim());
+  const mode=searching?'search':page;
+  const [title,intro,section]=pages[mode];
+  $('heading').textContent=title;
+  $('intro').textContent=intro;
+  $('fast').hidden=mode!=='skill';
+  $('catalog').hidden=mode==='guide';
+  $('guide').hidden=mode!=='guide';
+  $('clear').hidden=!query.value;
+  $('hint').hidden=!!query.value;
+  $('refnote').hidden=mode!=='ref';
+  $('extranote').hidden=mode!=='extra';
+  const parent={extra:'skill',index:'guide',manage:'guide'}[mode];
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.page===(parent||mode)));
+  if(mode==='guide')return;
+  $('listTitle').textContent=section;
+  const change=$('mode');
+  change.hidden=searching||mode==='ref';
+  change.dataset.page=parent||'extra';
+  change.textContent=parent?(parent==='skill'?'← 返回找技能':'← 返回目录'):'其他版本与样例 ('+entries.filter(e=>e.view==='extra').length+') →';
+  const all=matches();
+  const group=e=>searching?e.view:e.cat;
+  const categories=Array.from(new Set(all.map(group)));
+  if(!categories.includes(filter))filter='';
+  const selected=all.filter(e=>!filter||group(e)===filter);
+  const chips=$('chips');
+  chips.hidden=categories.length<2;
+  chips.replaceChildren();
+  for(const k of ['',...categories]){
+    const n=all.filter(e=>!k||group(e)===k).length;
+    const text=k?(searching?pages[k][3]+' '+n:k):'全部';
+    const btn=el('button','',text);
+    btn.dataset.filter=k;
+    btn.setAttribute('aria-pressed',k===filter);
+    chips.append(btn);
+  }
+  $('count').textContent=selected.length+' '+(mode==='skill'?'个入口':'项');
+  $('empty').hidden=!!selected.length;
+  $('results').hidden=!selected.length;
+  $('searchnote').hidden=!searching||!selected.some(e=>e.cat==='异常归档');
+  const limit=8;
+  const visible=expanded?selected:selected.slice(0,limit);
+  $('items').replaceChildren(...visible.map(e=>e.row));
+  $('more').hidden=selected.length<=limit;
+  $('more').textContent=expanded?'收起清单 ↑':'展开其余 '+(selected.length-limit)+' 项 ↓';
+}
+function go(where){
+  page=where;filter='';expanded=false;query.value='';
+  draw();window.scrollTo(0,0);
+}
+document.addEventListener('click',ev=>{
+  const btn=ev.target.closest('button');
+  if(!btn)return;
+  if(btn.dataset.page)go(btn.dataset.page);
+  if(btn.hasAttribute('data-filter')){
+    filter=btn.dataset.filter;expanded=false;
+    draw();
+    if(btn.parentNode===null)$('chips').querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
+  }
+});
+$('more').addEventListener('click',()=>{
+  expanded=!expanded;draw();
+  if(!expanded)$('catalog').scrollIntoView({block:'start'});
+});
+query.addEventListener('input',()=>{filter='';expanded=false;draw()});
+function clearSearch(){go(page);query.focus()}
+$('clear').addEventListener('click',clearSearch);
+document.addEventListener('keydown',ev=>{
+  if(ev.ctrlKey||ev.metaKey||ev.altKey||ev.isComposing)return;
+  if(ev.key==='/'&&document.activeElement!==query){ev.preventDefault();query.focus();query.select()}
+  if(ev.key==='Escape'&&query.value){ev.preventDefault();clearSearch()}
+});
+draw();
+</script>
+</body>
+</html>

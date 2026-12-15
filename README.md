@@ -78,26 +78,39 @@
 ---
 ## 快速使用（同步脚本）
 
+> **先找技能**　双击根目录的 [从这里开始.html](./从这里开始.html)，按用途、名字或目录搜索。页面也能看资料、查实际位置。
+> 常用入口有 [设计网页](./frontend/garden-skills/skills/web-design-engineer/SKILL.md)、[做视频](./ae/hyperframes/skills/hyperframes/SKILL.md)、[做封面海报](./design/qiaomu-mondo-poster-design/SKILL.md)、[写公众号长文](./writing/khazix-skills/khazix-writer/SKILL.md) 和 [去掉 AI 味](./writing/human-writing/human-writing/SKILL.md)。
+>
+> **同步前先搜项目名。** 脚本只查 `分类 ID/项目名/.git`。例如 `ae/hyperframes` 已存在，脚本仍会把 `effects/hyperframes` 标为「未拉取」，同步时可能再拉一份。第三方目录未随根仓库提交，换机后部分链接可能缺文件。最新位置与数量见导览的「理解目录」。
+
+**更新导览**　增删收藏、移动文件或修改清单后，在仓库根目录运行一次，再刷新或双击 HTML。只更新现有导航页，不联网、不拉取仓库。请保留该页，中文说明和快捷入口都存在里面。
+
+```bash
+node scripts/refresh-guide.js
+```
+
+分类参数取自 [skills.json](./skills.json) 的 `id`。第三方仓库分为 `cover`、`ui`、`effects`、`writing`，`custom` 只列自研条目。先在根目录用下列任一方式查看状态，确认仓库位置后再选一条同步命令。
+
 ### 方式 1：Node.js（推荐，跨平台且不受 Windows 执行策略限制）
 
 ```bash
-# 查看当前清单与本地状态
+# 只查看清单，第二行只看特效与动效
 node scripts/sync-skills.js --list
-
-# 拉取/更新全部 GitHub Skill 仓库（默认浅克隆 --depth 1）
-node scripts/sync-skills.js
-
-# 仅拉取/更新指定分类（frontend / design / ae）
-node scripts/sync-skills.js --category ae
-
-# 仅拉取/更新单个 Skill
-node scripts/sync-skills.js --only impeccable
+node scripts/sync-skills.js --category effects --list
 ```
+
+- 单个仓库（本机位置吻合） `node scripts/sync-skills.js --only human-writing`
+- 按分类同步（确认不会重复拉取后） `node scripts/sync-skills.js --category effects`
+- 全量同步（新仓库默认浅克隆 `--depth 1`） `node scripts/sync-skills.js`
 
 ### 方式 2：PowerShell
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1
-powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1 -Category ae
-powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1 -Only hyperframes
+# 同样只查看清单与指定分类
+powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1 -List
+powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1 -Category effects -List
 ```
+
+- 单个仓库（本机位置吻合） `powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1 -Only human-writing`
+- 按分类同步（确认不会重复拉取后） `powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1 -Category effects`
+- 全量同步（会尝试拉取所有缺少的仓库） `powershell -ExecutionPolicy Bypass -File scripts/sync-skills.ps1`
