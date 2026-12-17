@@ -24,6 +24,13 @@
           "url": "./custom/content-creation-system/SKILL.md",
           "type": "local",
           "description": "精简版爆款内容创作流程 SOP：广泛打击×独特供给，素材→衔接点→选题包装→自检四步法"
+        },
+        {
+          "name": "deep-work-thinking",
+          "repo": "",
+          "url": "./custom/deep-work-thinking/SKILL.md",
+          "type": "local",
+          "description": "深度工作思考框架：内置防过度思考铁律 + 4 阶段 10 大思考模式 + 3 组高频连招，用于重要决策、需求排雷、红队挑刺与复盘沉淀"
         }
       ]
     },
