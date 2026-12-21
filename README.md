@@ -48,6 +48,12 @@
 | **Denotes** | [denotes.dev](https://denotes.dev/) | 开发者与设计资源导航/笔记平台 |
 | **Topinspo** | [topinspo.design](https://topinspo.design/) | 精选设计灵感与视觉作品参考平台 |
 | **Wall of Icons - Icon Museum** | [icon.museum](https://icon.museum/wall) | 图标博物馆（Icon Museum）精选图标墙与图标设计灵感 |
+| **React Bits** | [reactbits.dev](https://reactbits.dev/) | 各种炫酷的文字、背景和交互动效 React 组件库 |
+| **Aceternity UI** | [ui.aceternity.com](https://ui.aceternity.com/) | 高级感拉满的网页组件与动效库 |
+| **Motion Primitives** | [motion-primitives.com](https://motion-primitives.com/) | 各种丝滑的微交互动画组件库 |
+| **Cult UI** | [cult-ui.com](https://cult-ui.com/) | 精致的创意交互 UI 组件库 |
+| **Animate UI** | [animate-ui.com](https://animate-ui.com/) | 自带动画效果的 UI 组件库 |
+| **Libraries.dev** | [libraries.dev](https://libraries.dev/) | 精选前端与视频级神仙动效组件库导航 |
 
 ---
 

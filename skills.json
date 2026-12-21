@@ -183,6 +183,48 @@
           "url": "https://icon.museum/wall",
           "type": "website",
           "description": "图标博物馆（Icon Museum）精选图标墙与图标设计灵感"
+        },
+        {
+          "name": "React Bits",
+          "repo": "",
+          "url": "https://reactbits.dev/",
+          "type": "website",
+          "description": "各种炫酷的文字、背景和交互动效 React 组件库"
+        },
+        {
+          "name": "Aceternity UI",
+          "repo": "",
+          "url": "https://ui.aceternity.com/",
+          "type": "website",
+          "description": "高级感拉满的网页组件与动效库"
+        },
+        {
+          "name": "Motion Primitives",
+          "repo": "",
+          "url": "https://motion-primitives.com/",
+          "type": "website",
+          "description": "各种丝滑的微交互动画组件库"
+        },
+        {
+          "name": "Cult UI",
+          "repo": "",
+          "url": "https://cult-ui.com/",
+          "type": "website",
+          "description": "精致的创意交互 UI 组件库"
+        },
+        {
+          "name": "Animate UI",
+          "repo": "",
+          "url": "https://animate-ui.com/",
+          "type": "website",
+          "description": "自带动画效果的 UI 组件库"
+        },
+        {
+          "name": "Libraries.dev",
+          "repo": "",
+          "url": "https://libraries.dev/",
+          "type": "website",
+          "description": "精选前端与视频级神仙动效组件库导航"
         }
       ]
     },
