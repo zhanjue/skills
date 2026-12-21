@@ -14,6 +14,7 @@
 | **video-publish-workflow** | [`video-publish-workflow`](./custom/video-publish-workflow/SKILL.md) | 出视频标准流程 SOP：包含发布前违规检测（规避引导进群领安装包、快速变现等表述）与发布后评论区运营 |
 | **content-creation-system** | [`content-creation-system`](./custom/content-creation-system/SKILL.md) | 精简版爆款内容创作流程 SOP：广泛打击×独特供给，素材→衔接点→选题包装→自检四步法 |
 | **deep-work-thinking** | [`deep-work-thinking`](./custom/deep-work-thinking/SKILL.md) | 深度工作思考框架：内置防过度思考铁律 + 4 阶段 10 大思考模式 + 3 组高频连招，用于重要决策、需求排雷、红队挑刺与复盘沉淀 |
+| **vlog-formula-shooting** | [`vlog-formula-shooting`](./custom/vlog-formula-shooting/SKILL.md) | 工业化 Vlog 四段式拍法公式：爆点前置、交代目的（漏斗原则+聚焦任务）、叙事展开（拍人和事+三层声音）、首尾呼应结尾 |
 
 ---
 

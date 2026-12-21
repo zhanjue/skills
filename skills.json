@@ -31,6 +31,13 @@
           "url": "./custom/deep-work-thinking/SKILL.md",
           "type": "local",
           "description": "深度工作思考框架：内置防过度思考铁律 + 4 阶段 10 大思考模式 + 3 组高频连招，用于重要决策、需求排雷、红队挑刺与复盘沉淀"
+        },
+        {
+          "name": "vlog-formula-shooting",
+          "repo": "",
+          "url": "./custom/vlog-formula-shooting/SKILL.md",
+          "type": "local",
+          "description": "工业化 Vlog 四段式拍法公式：爆点前置、交代目的（漏斗原则+聚焦任务）、叙事展开（拍人和事+三层声音）、首尾呼应结尾"
         }
       ]
     },
