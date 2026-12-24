@@ -15,6 +15,7 @@
 | **content-creation-system** | [`content-creation-system`](./custom/content-creation-system/SKILL.md) | 精简版爆款内容创作流程 SOP：广泛打击×独特供给，素材→衔接点→选题包装→自检四步法 |
 | **deep-work-thinking** | [`deep-work-thinking`](./custom/deep-work-thinking/SKILL.md) | 深度工作思考框架：内置防过度思考铁律 + 4 阶段 10 大思考模式 + 3 组高频连招，用于重要决策、需求排雷、红队挑刺与复盘沉淀 |
 | **vlog-formula-shooting** | [`vlog-formula-shooting`](./custom/vlog-formula-shooting/SKILL.md) | 工业化 Vlog 四段式拍法公式：爆点前置、交代目的（漏斗原则+聚焦任务）、叙事展开（拍人和事+三层声音）、首尾呼应结尾 |
+| **vlog-formula-script** | [`vlog-formula-script`](./custom/vlog-formula-script/SKILL.md) | Vlog 工业化/公式化拍摄与脚本策划 Skill：含 SKILL.md 主说明书与 cases-and-templates.md 案例模板 |
 
 ---
 
@@ -82,6 +83,27 @@
 | **khazix-skills** | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 卡兹克开源的写作与内容创作类 Agent Skills 合集 |
 | **human-writing** | [KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) | 专门消除 AI 味、报告腔与套话的拟人化中文写作 Skill |
 | **master-skill** | [swaylq/master-skill](https://github.com/swaylq/master-skill) | 包含 short-video-ads-master 等行业 Master OS 原型 Skill（短视频广告投放、脚本钩子、千川/巨量引擎优化） |
+
+---
+
+## 五、软件工程与开发流 (Software Engineering & Workflow) (`engineering/`)
+
+| 名称 | 仓库 / 链接 | 简介 |
+|---|---|---|
+| **in-your-own-words** | [cursor/plugins](./engineering/in-your-own-words/SKILL.md) | 用大白话复述理解，先对齐意图不盲动，防止 AI 理解跑偏直接开写导致返工（pstack） |
+| **reframe** | [cursor/plugins](./engineering/reframe/SKILL.md) | 提供专业术语重构需求、提升视野，避免外行描述导致 AI 给出平庸方案（pstack） |
+| **sharpen** | [cursor/plugins](./engineering/sharpen/SKILL.md) | 专家视角深化 Prompt、丰富前置标准，杜绝遗漏工程考量（pstack） |
+| **grilling** | [mattpocock/skills](./engineering/grilling/SKILL.md) | 构建设计树多轮反问、逼出隐藏假设，消除“多猜少问”，强制动工前想透边界（mattpocock） |
+| **to-spec** | [mattpocock/skills](./engineering/to-spec/SKILL.md) | 合成正式规格书（Spec）并锁死验收标准，防止关掉对话后 AI 遗忘上下文与边界（mattpocock） |
+| **to-tickets** | [mattpocock/skills](./engineering/to-tickets/SKILL.md) | 按垂直切片拆分为独立可交付小工单，避免“大锅饭”开发导致无法阶段性验收（mattpocock） |
+| **tdd** | [mattpocock/skills](./engineering/tdd/SKILL.md) | 严格“红-绿-重构”先测试再写代码，杜绝“能编译跑不通”，确保重构不崩（mattpocock） |
+| **create-verification-skill** | [cursor/plugins](./engineering/create-verification-skill/SKILL.md) | 自动生成本地真机验证脚本并抓取运行证据，杜绝 AI 靠 Build Pass 糊弄（pstack） |
+| **handoff** | [mattpocock/skills](./engineering/handoff/SKILL.md) | 压缩当前进度、结论与上下文为交接文档，消除 token 爆炸与换窗口重复叙述（mattpocock） |
+| **bro** | [cursor/plugins](./engineering/bro/SKILL.md) | 剥离废话、转为大白话和核心变动摘要，快速获取改动实质、消除无效阅读负担（pstack） |
+| **improve-codebase-architecture** | [mattpocock/skills](./engineering/improve-codebase-architecture/SKILL.md) | 扫描高频改动并输出模块优化建议与架构报告，避免 AI 狂写导致架构腐化零散（mattpocock） |
+| **retro** | [mattpocock/skills](./engineering/retro/SKILL.md) | 总结会话摩擦、提炼仓库环境优化建议，防止每次 AI 都在同样的环境坑里踩雷（mattpocock） |
+| **correct** | [cursor/plugins](./engineering/correct/SKILL.md) | 将重复犯错固化为架构、类型、CI 拦截硬约束并验证生效，解决 Prompt 规则被无视的顽疾（pstack） |
+| **no-prose** | [cursor/plugins](./engineering/no-prose/SKILL.md) | 消融 rules/AGENTS.md 等文档废话、转为代码强拦截，缩减规则体积与 Token 浪费（pstack） |
 
 ---
 ## 快速使用（同步脚本）
