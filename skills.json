@@ -45,6 +45,13 @@
           "url": "./custom/vlog-formula-script/SKILL.md",
           "type": "local",
           "description": "Vlog 工业化/公式化拍摄与脚本策划 Skill：含 SKILL.md 主说明书与 cases-and-templates.md 案例模板"
+        },
+        {
+          "name": "ten-step-story-script",
+          "repo": "",
+          "url": "./custom/ten-step-story-script/SKILL.md",
+          "type": "local",
+          "description": "十步任务式叙事/口播脚本结构：赋予身份→发布任务→资源限制→互动决策→引经据典→重新决策→回收开头"
         }
       ]
     },

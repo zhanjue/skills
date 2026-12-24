@@ -16,6 +16,7 @@
 | **deep-work-thinking** | [`deep-work-thinking`](./custom/deep-work-thinking/SKILL.md) | 深度工作思考框架：内置防过度思考铁律 + 4 阶段 10 大思考模式 + 3 组高频连招，用于重要决策、需求排雷、红队挑刺与复盘沉淀 |
 | **vlog-formula-shooting** | [`vlog-formula-shooting`](./custom/vlog-formula-shooting/SKILL.md) | 工业化 Vlog 四段式拍法公式：爆点前置、交代目的（漏斗原则+聚焦任务）、叙事展开（拍人和事+三层声音）、首尾呼应结尾 |
 | **vlog-formula-script** | [`vlog-formula-script`](./custom/vlog-formula-script/SKILL.md) | Vlog 工业化/公式化拍摄与脚本策划 Skill：含 SKILL.md 主说明书与 cases-and-templates.md 案例模板 |
+| **ten-step-story-script** | [`ten-step-story-script`](./custom/ten-step-story-script/SKILL.md) | 十步任务式叙事/口播脚本结构：赋予身份→发布任务→资源限制→互动决策→引经据典→重新决策→回收开头 |
 
 ---
 
