@@ -29,6 +29,7 @@ description: 视频与口播公式化拍摄、脚本策划及故事反转工具�
 
 > 需要查阅各模板完整细则、转化话术与混搭公式时，读取 `references/templates-library.md`。
 > 需要查阅故事反转 7 招案例、生活类比库、头部 Vlog 对照表与完整自检表时，读取 `references/story-twists-and-cases.md`。
+> 需要审核、打分或诊断现有文案是否符合全部要素时，读取 `assets/script-review-checklist.md`。
 
 ## 执行流程
 
