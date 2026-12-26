@@ -232,6 +232,20 @@
           "url": "https://libraries.dev/",
           "type": "website",
           "description": "精选前端与视频级神仙动效组件库导航"
+        },
+        {
+          "name": "ianneo.xyz",
+          "repo": "",
+          "url": "https://www.ianneo.xyz/",
+          "type": "website",
+          "description": "独立产品设计师 / AI Builder @ianneo_ai 个人网站与作品导航"
+        },
+        {
+          "name": "beUI",
+          "repo": "",
+          "url": "https://beui.dev/",
+          "type": "website",
+          "description": "开源 React / Next.js / React Native 动效 UI 组件库（Motion + Tailwind CSS）"
         }
       ]
     },

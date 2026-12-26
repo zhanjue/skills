@@ -55,6 +55,8 @@
 | **Cult UI** | [cult-ui.com](https://cult-ui.com/) | 精致的创意交互 UI 组件库 |
 | **Animate UI** | [animate-ui.com](https://animate-ui.com/) | 自带动画效果的 UI 组件库 |
 | **Libraries.dev** | [libraries.dev](https://libraries.dev/) | 精选前端与视频级神仙动效组件库导航 |
+| **ianneo.xyz** | [ianneo.xyz](https://www.ianneo.xyz/) | 独立产品设计师 / AI Builder @ianneo_ai 个人网站与作品导航 |
+| **beUI** | [beui.dev](https://beui.dev/) | 开源 React / Next.js / React Native 动效 UI 组件库（Motion + Tailwind CSS） |
 
 ---
 
