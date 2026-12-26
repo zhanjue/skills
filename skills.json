@@ -274,6 +274,20 @@
           "url": "https://topinspo.design/systems",
           "type": "website",
           "description": "Topinspo 收录的 30 套优秀设计规范 / Design Guidelines"
+        },
+        {
+          "name": "anti-slop",
+          "repo": "miqdadbadjuber/anti-slop",
+          "url": "https://github.com/miqdadbadjuber/anti-slop",
+          "type": "github",
+          "description": "含 antislop-layoutmobile：移动端与响应式网格防溢出、防硬挤布局 Skill"
+        },
+        {
+          "name": "MengTo/Skills",
+          "repo": "MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills",
+          "type": "github",
+          "description": "含 agency-grid-layout-minimal：工作室风格极简编辑网格与大字排版 Skill"
         }
       ]
     },

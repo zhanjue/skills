@@ -61,6 +61,8 @@
 | **Typewolf** | [typewolf.com](https://typewolf.com/) | 网页排版与字体搭配参考指南（含 Google Fonts / 商用字体推荐） |
 | **Fontshare** | [fontshare.com](https://fontshare.com/) | Indian Type Foundry 提供的免费高质量商用字体库 |
 | **Topinspo - Design Systems** | [topinspo.design](https://topinspo.design/systems) | Topinspo 收录的 30 套优秀设计规范 / Design Guidelines |
+| **anti-slop** | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 含 antislop-layoutmobile：移动端与响应式网格防溢出、防硬挤布局 Skill |
+| **MengTo/Skills** | [MengTo/Skills](https://github.com/MengTo/Skills) | 含 agency-grid-layout-minimal：工作室风格极简编辑网格与大字排版 Skill |
 
 ---
 
