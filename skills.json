@@ -246,6 +246,34 @@
           "url": "https://beui.dev/",
           "type": "website",
           "description": "开源 React / Next.js / React Native 动效 UI 组件库（Motion + Tailwind CSS）"
+        },
+        {
+          "name": "Fonts In Use",
+          "repo": "",
+          "url": "https://fontsinuse.com/",
+          "type": "website",
+          "description": "真实设计项目中的字体使用案例与排版灵感档案库"
+        },
+        {
+          "name": "Typewolf",
+          "repo": "",
+          "url": "https://typewolf.com/",
+          "type": "website",
+          "description": "网页排版与字体搭配参考指南（含 Google Fonts / 商用字体推荐）"
+        },
+        {
+          "name": "Fontshare",
+          "repo": "",
+          "url": "https://fontshare.com/",
+          "type": "website",
+          "description": "Indian Type Foundry 提供的免费高质量商用字体库"
+        },
+        {
+          "name": "Topinspo - Design Systems",
+          "repo": "",
+          "url": "https://topinspo.design/systems",
+          "type": "website",
+          "description": "Topinspo 收录的 30 套优秀设计规范 / Design Guidelines"
         }
       ]
     },

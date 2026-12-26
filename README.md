@@ -57,6 +57,10 @@
 | **Libraries.dev** | [libraries.dev](https://libraries.dev/) | 精选前端与视频级神仙动效组件库导航 |
 | **ianneo.xyz** | [ianneo.xyz](https://www.ianneo.xyz/) | 独立产品设计师 / AI Builder @ianneo_ai 个人网站与作品导航 |
 | **beUI** | [beui.dev](https://beui.dev/) | 开源 React / Next.js / React Native 动效 UI 组件库（Motion + Tailwind CSS） |
+| **Fonts In Use** | [fontsinuse.com](https://fontsinuse.com/) | 真实设计项目中的字体使用案例与排版灵感档案库 |
+| **Typewolf** | [typewolf.com](https://typewolf.com/) | 网页排版与字体搭配参考指南（含 Google Fonts / 商用字体推荐） |
+| **Fontshare** | [fontshare.com](https://fontshare.com/) | Indian Type Foundry 提供的免费高质量商用字体库 |
+| **Topinspo - Design Systems** | [topinspo.design](https://topinspo.design/systems) | Topinspo 收录的 30 套优秀设计规范 / Design Guidelines |
 
 ---
 
