@@ -56,6 +56,9 @@
 | **Animate UI** | [animate-ui.com](https://animate-ui.com/) | 自带动画效果的 UI 组件库 |
 | **Libraries.dev** | [libraries.dev](https://libraries.dev/) | 精选前端与视频级神仙动效组件库导航 |
 | **ianneo.xyz** | [ianneo.xyz](https://www.ianneo.xyz/) | 独立产品设计师 / AI Builder @ianneo_ai 个人网站与作品导航 |
+| **ianneo.xyz/showcase** | [ianneo.xyz](https://ianneo.xyz/showcase) | @ianneo_ai 整理的设计案例合集 |
+| **伊恩日刊 (iandaily.xyz)** | [iandaily.xyz](https://iandaily.xyz/) | @ianneo_ai 的 AI 与设计日刊 |
+| **审美开眼 (ianneo.notion.site/taste)** | [ianneo.notion.site](https://ianneo.notion.site/taste) | @ianneo_ai 整理的审美开眼 / 设计品味参考库 |
 | **beUI** | [beui.dev](https://beui.dev/) | 开源 React / Next.js / React Native 动效 UI 组件库（Motion + Tailwind CSS） |
 | **Fonts In Use** | [fontsinuse.com](https://fontsinuse.com/) | 真实设计项目中的字体使用案例与排版灵感档案库 |
 | **Typewolf** | [typewolf.com](https://typewolf.com/) | 网页排版与字体搭配参考指南（含 Google Fonts / 商用字体推荐） |

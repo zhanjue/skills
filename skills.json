@@ -241,6 +241,27 @@
           "description": "独立产品设计师 / AI Builder @ianneo_ai 个人网站与作品导航"
         },
         {
+          "name": "ianneo.xyz/showcase",
+          "repo": "",
+          "url": "https://ianneo.xyz/showcase",
+          "type": "website",
+          "description": "@ianneo_ai 整理的设计案例合集"
+        },
+        {
+          "name": "伊恩日刊 (iandaily.xyz)",
+          "repo": "",
+          "url": "https://iandaily.xyz/",
+          "type": "website",
+          "description": "@ianneo_ai 的 AI 与设计日刊"
+        },
+        {
+          "name": "审美开眼 (ianneo.notion.site/taste)",
+          "repo": "",
+          "url": "https://ianneo.notion.site/taste",
+          "type": "website",
+          "description": "@ianneo_ai 整理的审美开眼 / 设计品味参考库"
+        },
+        {
           "name": "beUI",
           "repo": "",
           "url": "https://beui.dev/",
