@@ -29,6 +29,7 @@
 | **Behance - YouTube Thumbnail** | [behance.net](https://www.behance.net/search/projects?search=youtube%20thumbnail) | Behance 上的 YouTube 封面/缩略图设计灵感与作品参考 |
 | **Dribbble - Thumbnail** | [dribbble.com](https://dribbble.com/search/Thumbnail) | Dribbble 上的封面/缩略图设计灵感与作品参考 |
 | **Adobe Express - YouTube Thumbnail Maker** | [adobe.com](https://www.adobe.com/express/create/thumbnail/youtube) | Adobe Express 免费在线 YouTube 封面/缩略图制作工具 |
+| **ai-pose-gallery-zh** | [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | AI 角色参考工作台与姿势/服装/肖像画廊（含三视图、Depth 图与 ComfyUI 自定义节点） |
 
 ---
 

@@ -93,6 +93,13 @@
           "url": "https://www.adobe.com/express/create/thumbnail/youtube",
           "type": "website",
           "description": "Adobe Express 免费在线 YouTube 封面/缩略图制作工具"
+        },
+        {
+          "name": "ai-pose-gallery-zh",
+          "repo": "anhao/ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "type": "github",
+          "description": "AI 角色参考工作台与姿势/服装/肖像画廊（含三视图、Depth 图与 ComfyUI 自定义节点）"
         }
       ]
     },
