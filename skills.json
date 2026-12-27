@@ -309,6 +309,62 @@
           "url": "https://github.com/MengTo/Skills",
           "type": "github",
           "description": "含 agency-grid-layout-minimal：工作室风格极简编辑网格与大字排版 Skill"
+        },
+        {
+          "name": "affectui",
+          "repo": "flohoeller/affectui",
+          "url": "https://github.com/flohoeller/affectui",
+          "type": "github",
+          "description": "反 AI 廉价感 UI 组件库（Components）"
+        },
+        {
+          "name": "design-anti-slop",
+          "repo": "prathameshagrawal/design-anti-slop",
+          "url": "https://github.com/prathameshagrawal/design-anti-slop",
+          "type": "github",
+          "description": "反 AI 廉价感布局结构规范（Layout structure）"
+        },
+        {
+          "name": "ui-ux-pro-max-skill",
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "type": "github",
+          "description": "UX 交互与体验规范 Skill（UX rules）"
+        },
+        {
+          "name": "no-slop-ui",
+          "repo": "LeoStehlik/no-slop-ui",
+          "url": "https://github.com/LeoStehlik/no-slop-ui",
+          "type": "github",
+          "description": "后台与数据看板 UI 规范（Dashboards）"
+        },
+        {
+          "name": "anthropics/skills",
+          "repo": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "type": "github",
+          "description": "Anthropic 官方 Agent Skills 合集（Official）"
+        },
+        {
+          "name": "no-slop-design",
+          "repo": "agshinrajabov/no-slop-design",
+          "url": "https://github.com/agshinrajabov/no-slop-design",
+          "type": "github",
+          "description": "先定情绪板再动手的 UI 设计 Skill（Moodboard first）"
+        },
+        {
+          "name": "emilkowalski/skills",
+          "repo": "emilkowalski/skills",
+          "url": "https://github.com/emilkowalski/skills",
+          "type": "github",
+          "description": "Emil Kowalski 动效与微交互打磨 Skill（Motion polish）"
+        },
+        {
+          "name": "mose.lol",
+          "repo": "",
+          "url": "https://mose.lol/",
+          "type": "website",
+          "description": "UI / 动效与创意网页参考网站"
         }
       ]
     },

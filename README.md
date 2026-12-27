@@ -66,6 +66,14 @@
 | **Topinspo - Design Systems** | [topinspo.design](https://topinspo.design/systems) | Topinspo 收录的 30 套优秀设计规范 / Design Guidelines |
 | **anti-slop** | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 含 antislop-layoutmobile：移动端与响应式网格防溢出、防硬挤布局 Skill |
 | **MengTo/Skills** | [MengTo/Skills](https://github.com/MengTo/Skills) | 含 agency-grid-layout-minimal：工作室风格极简编辑网格与大字排版 Skill |
+| **affectui** | [flohoeller/affectui](https://github.com/flohoeller/affectui) | 反 AI 廉价感 UI 组件库（Components） |
+| **design-anti-slop** | [prathameshagrawal/design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop) | 反 AI 廉价感布局结构规范（Layout structure） |
+| **ui-ux-pro-max-skill** | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | UX 交互与体验规范 Skill（UX rules） |
+| **no-slop-ui** | [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | 后台与数据看板 UI 规范（Dashboards） |
+| **anthropics/skills** | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方 Agent Skills 合集（Official） |
+| **no-slop-design** | [agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design) | 先定情绪板再动手的 UI 设计 Skill（Moodboard first） |
+| **emilkowalski/skills** | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Emil Kowalski 动效与微交互打磨 Skill（Motion polish） |
+| **mose.lol** | [mose.lol](https://mose.lol/) | UI / 动效与创意网页参考网站 |
 
 ---
 
