@@ -372,6 +372,13 @@
           "url": "https://mose.lol/",
           "type": "website",
           "description": "UI / 动效与创意网页参考网站"
+        },
+        {
+          "name": "美叶 (meiye.art)",
+          "repo": "",
+          "url": "https://meiye.art/inspiration",
+          "type": "website",
+          "description": "美叶设计灵感库（精选 UI/UX、平面、插画与创意设计作品参考）"
         }
       ]
     },

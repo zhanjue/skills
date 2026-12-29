@@ -75,6 +75,7 @@
 | **no-slop-design** | [agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design) | 先定情绪板再动手的 UI 设计 Skill（Moodboard first） |
 | **emilkowalski/skills** | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Emil Kowalski 动效与微交互打磨 Skill（Motion polish） |
 | **mose.lol** | [mose.lol](https://mose.lol/) | UI / 动效与创意网页参考网站 |
+| **美叶 (meiye.art)** | [meiye.art](https://meiye.art/inspiration) | 美叶设计灵感库（精选 UI/UX、平面、插画与创意设计作品参考） |
 
 ---
 
