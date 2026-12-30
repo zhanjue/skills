@@ -3,138 +3,468 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>审美开眼 &amp; @ianneo_ai 素材归档</title>
+<title>审美开眼 &amp; @ianneo_ai 本地离线素材库</title>
 <style>
   :root { --bg: #0f1115; --card: #171a21; --border: #262b36; --text: #e8ecf1; --muted: #98a2b3; --accent: #7c9cff; }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-  header { padding: 32px 24px 20px; max-width: 1120px; margin: 0 auto; border-bottom: 1px solid var(--border); }
-  h1 { margin: 0 0 8px; font-size: 28px; }
-  .sub { color: var(--muted); margin: 0; font-size: 14px; }
+  header { padding: 28px 24px 18px; max-width: 1200px; margin: 0 auto; border-bottom: 1px solid var(--border); }
+  h1 { margin: 0 0 8px; font-size: 26px; }
+  .sub, .muted { color: var(--muted); font-size: 14px; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  main { max-width: 1120px; margin: 0 auto; padding: 24px; }
+  nav { max-width: 1200px; margin: 16px auto 0; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { padding: 4px 10px; border-radius: 999px; background: var(--card); border: 1px solid var(--border); font-size: 12px; color: var(--text); }
+  .pill:hover { border-color: var(--accent); text-decoration: none; }
+  main { max-width: 1200px; margin: 0 auto; padding: 20px 24px 48px; }
   section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
-  h2 { margin: 0 0 12px; font-size: 20px; }
-  h3 { margin: 14px 0 8px; font-size: 15px; color: var(--muted); }
-  ul { margin: 6px 0 12px; padding-left: 20px; }
-  li { margin: 4px 0; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-top: 10px; }
-  .grid img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); background: #0b0d12; }
-  .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; background: #232a3a; color: #b6c4e8; margin-right: 6px; }
+  .sec-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+  h2 { margin: 0; font-size: 20px; }
+  h3 { margin: 10px 0 6px; font-size: 14px; color: var(--muted); }
+  .actions { display: flex; gap: 8px; }
+  .btn { padding: 4px 10px; border-radius: 6px; background: #232a3a; color: #dbe4ff; font-size: 12px; }
+  .btn:hover { background: #2e374d; text-decoration: none; }
+  ul { margin: 4px 0 12px; padding-left: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+  .grid img { width: 100%; height: 170px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); background: #0b0d12; display: block; }
 </style>
 </head>
 <body>
 <header>
-  <h1>审美开眼 &amp; @ianneo_ai 素材归档</h1>
-  <p class="sub">整理自 <a href="https://x.com/ianneo_ai" target="_blank">@ianneo_ai</a> 与 <a href="https://ianneo.notion.site/taste" target="_blank">ianneo.notion.site/taste</a>（已抓取 Day 01–10 详情 + X 汇总链接 + Day 11–28 目录）</p>
+  <h1>审美开眼 &amp; @ianneo_ai 本地离线素材库</h1>
+  <p class="sub">所有图片与 MHTML 均已下载到本地，离线直接打开即可完整浏览。</p>
 </header>
+<nav>
+  <a class="pill" href="#x-profile">X 汇总</a>
+  <a class="pill" href="#day-01">DAY-01 (5)</a>
+      <a class="pill" href="#day-02">DAY-02 (0)</a>
+      <a class="pill" href="#day-03">DAY-03 (0)</a>
+      <a class="pill" href="#day-04">DAY-04 (0)</a>
+      <a class="pill" href="#day-05">DAY-05 (0)</a>
+      <a class="pill" href="#day-06">DAY-06 (0)</a>
+      <a class="pill" href="#day-07">DAY-07 (0)</a>
+      <a class="pill" href="#day-08">DAY-08 (0)</a>
+      <a class="pill" href="#day-09">DAY-09 (0)</a>
+      <a class="pill" href="#day-10">DAY-10 (0)</a>
+      <a class="pill" href="#day-11">DAY-11 (0)</a>
+      <a class="pill" href="#day-12">DAY-12 (0)</a>
+      <a class="pill" href="#day-13">DAY-13 (0)</a>
+      <a class="pill" href="#day-14">DAY-14 (0)</a>
+      <a class="pill" href="#day-15">DAY-15 (0)</a>
+      <a class="pill" href="#day-16">DAY-16 (0)</a>
+      <a class="pill" href="#day-17">DAY-17 (0)</a>
+      <a class="pill" href="#day-18">DAY-18 (0)</a>
+      <a class="pill" href="#day-19">DAY-19 (0)</a>
+      <a class="pill" href="#day-20">DAY-20 (0)</a>
+      <a class="pill" href="#day-21">DAY-21 (0)</a>
+      <a class="pill" href="#day-22">DAY-22 (0)</a>
+      <a class="pill" href="#day-23">DAY-23 (0)</a>
+      <a class="pill" href="#day-24">DAY-24 (0)</a>
+      <a class="pill" href="#day-25">DAY-25 (0)</a>
+      <a class="pill" href="#day-26">DAY-26 (0)</a>
+      <a class="pill" href="#day-27">DAY-27 (3)</a>
+      <a class="pill" href="#day-28">DAY-28 (11)</a>
+</nav>
 <main>
   <section id="x-profile">
     <h2>X (@ianneo_ai) 主页与汇总链接</h2>
     <ul>
-      <li><span class="tag">X 主页</span><a href="https://x.com/ianneo_ai" target="_blank">https://x.com/ianneo_ai</a></li>
-      <li><span class="tag">个人网站</span><a href="https://www.ianneo.xyz/" target="_blank">https://www.ianneo.xyz/</a></li>
-      <li><span class="tag">设计案例合集</span><a href="https://ianneo.xyz/showcase" target="_blank">https://ianneo.xyz/showcase</a></li>
-      <li><span class="tag">Design Engineer Notes</span><a href="https://denotes.dev/" target="_blank">https://denotes.dev/</a></li>
-      <li><span class="tag">设计资源站</span><a href="https://topinspo.design/" target="_blank">https://topinspo.design/</a>（Design Systems：<a href="https://topinspo.design/systems" target="_blank">topinspo.design/systems</a>）</li>
-      <li><span class="tag">伊恩日刊</span><a href="https://iandaily.xyz/" target="_blank">https://iandaily.xyz/</a></li>
-      <li><span class="tag">审美开眼</span><a href="https://ianneo.notion.site/taste" target="_blank">https://ianneo.notion.site/taste</a></li>
-      <li><span class="tag">7 个布局 Skills 推文</span><a href="https://x.com/ianneo_ai/status/2136691173054140592" target="_blank">status/2136691173054140592</a>（含 <code>responsive-design</code>、<code>better-layout</code>、<code>visual-design-foundations</code>、<code>antislop-layoutmobile</code>、<code>alignment</code>、<code>agency-grid-layout-minimal</code>、<code>viewports</code>）</li>
-      <li><span class="tag">字体推荐</span><a href="https://fontsinuse.com/" target="_blank">fontsinuse.com</a> · <a href="https://typewolf.com/" target="_blank">typewolf.com</a> · <a href="https://fontshare.com/" target="_blank">fontshare.com</a></li>
+      <li>X 主页：<a href="https://x.com/ianneo_ai" target="_blank">https://x.com/ianneo_ai</a></li>
+      <li>个人网站：<a href="https://www.ianneo.xyz/" target="_blank">https://www.ianneo.xyz/</a> · 案例合集：<a href="https://ianneo.xyz/showcase" target="_blank">ianneo.xyz/showcase</a></li>
+      <li>Design Engineer Notes：<a href="https://denotes.dev/" target="_blank">https://denotes.dev/</a></li>
+      <li>设计资源站：<a href="https://topinspo.design/" target="_blank">https://topinspo.design/</a>（Design Systems：<a href="https://topinspo.design/systems" target="_blank">topinspo.design/systems</a>）</li>
+      <li>伊恩日刊：<a href="https://iandaily.xyz/" target="_blank">https://iandaily.xyz/</a> · 审美开眼：<a href="https://ianneo.notion.site/taste" target="_blank">ianneo.notion.site/taste</a></li>
+      <li>字体推荐：<a href="https://fontsinuse.com/" target="_blank">fontsinuse.com</a> · <a href="https://typewolf.com/" target="_blank">typewolf.com</a> · <a href="https://fontshare.com/" target="_blank">fontshare.com</a></li>
     </ul>
   </section>
 
   <section id="day-01">
-    <h2>Day 01 审美开眼</h2>
-    <p><a href="https://ianneo.notion.site/Day-01-379e091a785680df8679d55fd70fa4ad" target="_blank">Notion 原页</a></p>
-    <h3>外链</h3>
-    <ul>
-      <li><a href="https://ahmedyassen.me/" target="_blank">https://ahmedyassen.me/</a></li>
-      <li><a href="https://www.jeffreybugahod.com/" target="_blank">https://www.jeffreybugahod.com/</a></li>
-      <li><a href="https://www.behance.net/gallery/250338441/Belfrage-Slab-Serif-Font" target="_blank">Belfrage Slab Serif Font (Behance)</a></li>
-    </ul>
-    <div class="grid">
-      <img src="https://ianneo.notion.site/image/attachment%3Ac0e4c819-a225-4e98-913a-555d8451e4f8%3ASmart_Home_Automation_Mobile_App_UI.jpg?table=block&id=379e091a-7856-8097-bd9b-d81e841ae740&spaceId=544f6d46-9f0a-41f4-9e58-2a6473a47956&width=1100&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl" loading="lazy" />
-      <img src="https://ianneo.notion.site/image/attachment%3A8b3dcfc9-2350-4f73-bfab-4eda842b7777%3AAI_Agent_Mobile_App__Command_Center__Workflow_Automation_UI.jpg?table=block&id=379e091a-7856-8038-87be-cd9717a41a39&spaceId=544f6d46-9f0a-41f4-9e58-2a6473a47956&width=1100&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl" loading="lazy" />
-      <img src="https://ianneo.notion.site/image/attachment%3A8bfeedd6-144f-4b12-8d2a-73e45f75206e%3AFinance_Mobile_App_UI__Smart_Banking__Expense_Analytics.jpg?table=block&id=379e091a-7856-809a-8f2c-d7db1cf68f34&spaceId=544f6d46-9f0a-41f4-9e58-2a6473a47956&width=1100&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl" loading="lazy" />
-      <img src="https://ianneo.notion.site/image/attachment%3Ae9bcff32-4a14-4ebd-bae9-30fe574a457a%3AJeffrey_Bugahod__Trusted_UXUI_Engineer_in_the_Philippines.png?table=block&id=379e091a-7856-80d2-b5fc-d2b9d2a7a689&spaceId=544f6d46-9f0a-41f4-9e58-2a6473a47956&width=1100&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl" loading="lazy" />
+    <div class="sec-head">
+      <h2>Day 01 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-01.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-01.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-01-379e091a785680df8679d55fd70fa4ad?pvs=25" target="_blank">Notion 原页</a>
+      </div>
     </div>
+    <h3>外链 (2)</h3><ul><li><a href="https://ahmedyassen.me/" target="_blank">https://ahmedyassen.me/</a></li><li><a href="https://www.jeffreybugahod.com/" target="_blank">https://www.jeffreybugahod.com/</a></li></ul>
+    <div class="grid"><a href="./assets/day-01/01.png" target="_blank"><img src="./assets/day-01/01.png" loading="lazy" /></a><a href="./assets/day-01/02.jpg" target="_blank"><img src="./assets/day-01/02.jpg" loading="lazy" /></a><a href="./assets/day-01/03.jpg" target="_blank"><img src="./assets/day-01/03.jpg" loading="lazy" /></a><a href="./assets/day-01/04.jpg" target="_blank"><img src="./assets/day-01/04.jpg" loading="lazy" /></a><a href="./assets/day-01/05.png" target="_blank"><img src="./assets/day-01/05.png" loading="lazy" /></a></div>
   </section>
 
   <section id="day-02">
-    <h2>Day 02 审美开眼</h2>
-    <p><a href="https://ianneo.notion.site/Day-02-379e091a785680799179e335ec45603e" target="_blank">Notion 原页</a></p>
-    <h3>外链</h3>
-    <ul>
-      <li><a href="https://07brand.webflow.io/" target="_blank">https://07brand.webflow.io/</a></li>
-      <li><a href="https://futurelondonacademy.co.uk/" target="_blank">https://futurelondonacademy.co.uk/</a></li>
-      <li><a href="https://www.orbix.studio/" target="_blank">https://www.orbix.studio/</a></li>
-    </ul>
+    <div class="sec-head">
+      <h2>Day 02 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-02.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-02.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-02-379e091a785680799179e335ec45603e?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-02.mhtml">day-02.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-02.png" target="_blank"><img src="./previews/day-02.png" loading="lazy" /></a></div>
   </section>
 
   <section id="day-03">
-    <h2>Day 03 审美开眼</h2>
-    <p><a href="https://ianneo.notion.site/Day-03-37be091a7856802a9e24dfc7a9af476c" target="_blank">Notion 原页</a></p>
-    <h3>外链</h3>
-    <ul>
-      <li><a href="https://www.ilcapoproduction.com/" target="_blank">https://www.ilcapoproduction.com/</a></li>
-      <li><a href="https://uxbert.com/" target="_blank">https://uxbert.com/</a></li>
-      <li><a href="https://www.supaste.com/" target="_blank">https://www.supaste.com/</a></li>
-      <li><a href="https://larevoltosa.es/" target="_blank">https://larevoltosa.es/</a></li>
-      <li><a href="https://secure-the-unknown.cyera.com/" target="_blank">https://secure-the-unknown.cyera.com/</a></li>
-    </ul>
+    <div class="sec-head">
+      <h2>Day 03 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-03.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-03.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-03-37be091a7856802a9e24dfc7a9af476c?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-03.mhtml">day-03.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-03.png" target="_blank"><img src="./previews/day-03.png" loading="lazy" /></a></div>
   </section>
 
   <section id="day-04">
-    <h2>Day 04 审美开眼</h2>
-    <p><a href="https://ianneo.notion.site/Day-04-37ce091a7856801ea6fefa7c01fa7d01" target="_blank">Notion 原页</a></p>
-    <h3>外链</h3>
-    <ul>
-      <li><a href="https://artefakt.mov/" target="_blank">https://artefakt.mov/</a></li>
-      <li><a href="https://www.web-rewind.com/" target="_blank">https://www.web-rewind.com/</a></li>
-      <li><a href="https://www.pixelvault.fit/" target="_blank">https://www.pixelvault.fit/</a></li>
-      <li><a href="https://www.framer.com/marketplace/components/infinite-cms-grid/" target="_blank">Infinite CMS Grid (Framer)</a></li>
-    </ul>
+    <div class="sec-head">
+      <h2>Day 04 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-04.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-04.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-04-37ce091a7856801ea6fefa7c01fa7d01?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-04.mhtml">day-04.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-04.png" target="_blank"><img src="./previews/day-04.png" loading="lazy" /></a></div>
   </section>
 
-  <section id="day-05-10">
-    <h2>Day 05 – Day 10 审美开眼</h2>
-    <ul>
-      <li><a href="https://ianneo.notion.site/Day-05-37ee091a7856801d8031da6b46416d0d" target="_blank">Day 05 审美开眼</a>（9 张图片 + 7 段 Higgsfield AI 视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-06-37fe091a785680d98277f80fabca3e36" target="_blank">Day 06 审美开眼</a>（17 张设计截图）</li>
-      <li><a href="https://ianneo.notion.site/Day-07-380e091a7856804db71fe1d939e2636d" target="_blank">Day 07 审美开眼</a>（20 张海报/品牌规范图片）</li>
-      <li><a href="https://ianneo.notion.site/Day-08-381e091a785680d68bb3f6b829711c8a" target="_blank">Day 08 审美开眼</a>（13 段动效交互视频：dissolve / gooey / trail / circular slider / mesh gradient 等）</li>
-      <li><a href="https://ianneo.notion.site/Day-09-382e091a785680cbad52d13d40e11f51" target="_blank">Day 09 审美开眼</a>（外链：<a href="https://k95.it/" target="_blank">k95.it</a> · <a href="https://store.elevenlabs.io/" target="_blank">store.elevenlabs.io</a> · <a href="https://sourceunknown.com/" target="_blank">sourceunknown.com</a>）</li>
-      <li><a href="https://ianneo.notion.site/Day-10-383e091a785680af88c8dd5c21177dff" target="_blank">Day 10 审美开眼</a>（交互动画视频合集）</li>
-    </ul>
+  <section id="day-05">
+    <div class="sec-head">
+      <h2>Day 05 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-05.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-05.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-05-37ee091a7856801d8031da6b46416d0d?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-05.mhtml">day-05.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-05.png" target="_blank"><img src="./previews/day-05.png" loading="lazy" /></a></div>
   </section>
 
-  <section id="day-11-28">
-    <h2>Day 11 – Day 20 审美开眼</h2>
-    <ul>
-      <li><a href="https://ianneo.notion.site/Day-11-384e091a785680a7ab2ae67132cc7f3d" target="_blank">Day 11 审美开眼</a>（5 图 + 7 视频 · 外链：<a href="https://www.pizza-amici.nl/" target="_blank">pizza-amici.nl</a> · <a href="https://dieselfarm.com/en/" target="_blank">dieselfarm.com</a>）</li>
-      <li><a href="https://ianneo.notion.site/Day-12-385e091a785680efb295ce11873eb7d5" target="_blank">Day 12 审美开眼</a>（26 张 SearchSystem 参考图）</li>
-      <li><a href="https://ianneo.notion.site/Day-13-387e091a785680d897e8f54934cd2a47" target="_blank">Day 13 审美开眼</a>（27 张图标设计图）</li>
-      <li><a href="https://ianneo.notion.site/Day-14-388e091a785680d48692f478b5ea0aab" target="_blank">Day 14 审美开眼</a>（15 段动效视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-15-389e091a78568058ad61cc24c5268b29" target="_blank">Day 15 审美开眼</a>（17 段动效视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-16-38be091a785680bdac12c1bc677fa0ff" target="_blank">Day 16 审美开眼</a>（9 张 UI/网页图 + 7 段视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-17-38ce091a78568038ba47c930dd2f9ad2" target="_blank">Day 17 审美开眼</a>（27 张字体动态 GIF）</li>
-      <li><a href="https://ianneo.notion.site/Day-18-38de091a7856802f8742d35fda5e2bdb" target="_blank">Day 18 审美开眼</a>（19 张网页截图）</li>
-      <li><a href="https://ianneo.notion.site/Day-19-38ee091a785680ecad8fe934f26398c7" target="_blank">Day 19 审美开眼</a>（3 张 AI/iOS 图 + 12 段视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-20-38fe091a785680988a83fe9b3d77fb78" target="_blank">Day 20 审美开眼</a>（27 张网页/产品图）</li>
-    </ul>
-    <h2>Day 21 – Day 28 审美开眼</h2>
-    <ul>
-      <li><a href="https://ianneo.notion.site/Day-21-391e091a785680acaf07c44405084ac9" target="_blank">Day 21 审美开眼</a>（15 段视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-22-393e091a785680538c56ec90cbbab393" target="_blank">Day 22 审美开眼</a>（17 段视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-23-394e091a785680d19eb8eb9ce6e2cc26" target="_blank">Day 23 审美开眼</a>（32 张图片）</li>
-      <li><a href="https://ianneo.notion.site/Day-24-395e091a7856808b92fbf6f921c9982e" target="_blank">Day 24 审美开眼</a>（23 段视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-25-396e091a785680f5bbc2f06effc27833" target="_blank">Day 25 审美开眼</a>（15 段视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-26-397e091a78568013931bc24ae10f310d" target="_blank">Day 26 审美开眼</a>（29 张图片）</li>
-      <li><a href="https://ianneo.notion.site/Day-27-39ce091a78568041a62bd3331345cb3b" target="_blank">Day 27 审美开眼</a>（6 张图片 + 15 段视频）</li>
-      <li><a href="https://ianneo.notion.site/Day-28-39de091a785680619f05f9f68f2e2e14" target="_blank">Day 28 审美开眼</a>（15 张图片）</li>
-    </ul>
+  <section id="day-06">
+    <div class="sec-head">
+      <h2>Day 06 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-06.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-06.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-06-37fe091a785680d98277f80fabca3e36?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-06.mhtml">day-06.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-06.png" target="_blank"><img src="./previews/day-06.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-07">
+    <div class="sec-head">
+      <h2>Day 07 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-07.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-07.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-07-380e091a7856804db71fe1d939e2636d?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-07.mhtml">day-07.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-07.png" target="_blank"><img src="./previews/day-07.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-08">
+    <div class="sec-head">
+      <h2>Day 08 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-08.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-08.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-08-381e091a785680d68bb3f6b829711c8a?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-08.mhtml">day-08.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-08.png" target="_blank"><img src="./previews/day-08.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-09">
+    <div class="sec-head">
+      <h2>Day 09 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-09.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-09.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-09-382e091a785680cbad52d13d40e11f51?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-09.mhtml">day-09.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-09.png" target="_blank"><img src="./previews/day-09.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-10">
+    <div class="sec-head">
+      <h2>Day 10 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-10.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-10.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-10-383e091a785680af88c8dd5c21177dff?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-10.mhtml">day-10.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-10.png" target="_blank"><img src="./previews/day-10.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-11">
+    <div class="sec-head">
+      <h2>Day 11 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-11.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-11.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-11-384e091a785680a7ab2ae67132cc7f3d?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-11.mhtml">day-11.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-11.png" target="_blank"><img src="./previews/day-11.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-12">
+    <div class="sec-head">
+      <h2>Day 12 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-12.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-12.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-12-385e091a785680efb295ce11873eb7d5?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-12.mhtml">day-12.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-12.png" target="_blank"><img src="./previews/day-12.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-13">
+    <div class="sec-head">
+      <h2>Day 13 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-13.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-13.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-13-387e091a785680d897e8f54934cd2a47?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-13.mhtml">day-13.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-13.png" target="_blank"><img src="./previews/day-13.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-14">
+    <div class="sec-head">
+      <h2>Day 14 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-14.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-14.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-14-388e091a785680d48692f478b5ea0aab?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-14.mhtml">day-14.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-14.png" target="_blank"><img src="./previews/day-14.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-15">
+    <div class="sec-head">
+      <h2>Day 15 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-15.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-15.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-15-389e091a78568058ad61cc24c5268b29?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-15.mhtml">day-15.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-15.png" target="_blank"><img src="./previews/day-15.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-16">
+    <div class="sec-head">
+      <h2>Day 16 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-16.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-16.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-16-38be091a785680bdac12c1bc677fa0ff?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-16.mhtml">day-16.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-16.png" target="_blank"><img src="./previews/day-16.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-17">
+    <div class="sec-head">
+      <h2>Day 17 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-17.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-17.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-17-38ce091a78568038ba47c930dd2f9ad2?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-17.mhtml">day-17.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-17.png" target="_blank"><img src="./previews/day-17.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-18">
+    <div class="sec-head">
+      <h2>Day 18 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-18.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-18.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-18-38de091a7856802f8742d35fda5e2bdb?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-18.mhtml">day-18.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-18.png" target="_blank"><img src="./previews/day-18.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-19">
+    <div class="sec-head">
+      <h2>Day 19 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-19.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-19.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-19-38ee091a785680ecad8fe934f26398c7?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-19.mhtml">day-19.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-19.png" target="_blank"><img src="./previews/day-19.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-20">
+    <div class="sec-head">
+      <h2>Day 20 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-20.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-20.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-20-38fe091a785680988a83fe9b3d77fb78?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-20.mhtml">day-20.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-20.png" target="_blank"><img src="./previews/day-20.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-21">
+    <div class="sec-head">
+      <h2>Day 21 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-21.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-21.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-21-391e091a785680acaf07c44405084ac9?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-21.mhtml">day-21.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-21.png" target="_blank"><img src="./previews/day-21.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-22">
+    <div class="sec-head">
+      <h2>Day 22 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-22.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-22.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-22-393e091a785680538c56ec90cbbab393?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-22.mhtml">day-22.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-22.png" target="_blank"><img src="./previews/day-22.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-23">
+    <div class="sec-head">
+      <h2>Day 23 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-23.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-23.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-23-394e091a785680d19eb8eb9ce6e2cc26?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-23.mhtml">day-23.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-23.png" target="_blank"><img src="./previews/day-23.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-24">
+    <div class="sec-head">
+      <h2>Day 24 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-24.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-24.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-24-395e091a7856808b92fbf6f921c9982e?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-24.mhtml">day-24.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-24.png" target="_blank"><img src="./previews/day-24.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-25">
+    <div class="sec-head">
+      <h2>Day 25 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-25.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-25.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-25-396e091a785680f5bbc2f06effc27833?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-25.mhtml">day-25.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-25.png" target="_blank"><img src="./previews/day-25.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-26">
+    <div class="sec-head">
+      <h2>Day 26 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-26.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-26.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-26-397e091a78568013931bc24ae10f310d?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <p class="muted">本页主要为视频素材，请打开本地离线归档查看：<a href="./mhtml/day-26.mhtml">day-26.mhtml</a></p>
+             <div class="grid"><a href="./previews/day-26.png" target="_blank"><img src="./previews/day-26.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-27">
+    <div class="sec-head">
+      <h2>Day 27 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-27.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-27.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-27-39ce091a78568041a62bd3331345cb3b?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <div class="grid"><a href="./assets/day-27/01.png" target="_blank"><img src="./assets/day-27/01.png" loading="lazy" /></a><a href="./assets/day-27/02.jpg" target="_blank"><img src="./assets/day-27/02.jpg" loading="lazy" /></a><a href="./assets/day-27/03.png" target="_blank"><img src="./assets/day-27/03.png" loading="lazy" /></a></div>
+  </section>
+
+  <section id="day-28">
+    <div class="sec-head">
+      <h2>Day 28 审美开眼</h2>
+      <div class="actions">
+        <a class="btn" href="./mhtml/day-28.mhtml">离线 MHTML</a>
+        <a class="btn" href="./previews/day-28.png" target="_blank">页面截图</a>
+        <a class="btn" href="https://ianneo.notion.site/Day-28-39de091a785680619f05f9f68f2e2e14?pvs=25" target="_blank">Notion 原页</a>
+      </div>
+    </div>
+    
+    <div class="grid"><a href="./assets/day-28/01.jpg" target="_blank"><img src="./assets/day-28/01.jpg" loading="lazy" /></a><a href="./assets/day-28/02.jpg" target="_blank"><img src="./assets/day-28/02.jpg" loading="lazy" /></a><a href="./assets/day-28/03.jpg" target="_blank"><img src="./assets/day-28/03.jpg" loading="lazy" /></a><a href="./assets/day-28/04.jpg" target="_blank"><img src="./assets/day-28/04.jpg" loading="lazy" /></a><a href="./assets/day-28/05.jpg" target="_blank"><img src="./assets/day-28/05.jpg" loading="lazy" /></a><a href="./assets/day-28/06.png" target="_blank"><img src="./assets/day-28/06.png" loading="lazy" /></a><a href="./assets/day-28/07.png" target="_blank"><img src="./assets/day-28/07.png" loading="lazy" /></a><a href="./assets/day-28/08.png" target="_blank"><img src="./assets/day-28/08.png" loading="lazy" /></a><a href="./assets/day-28/09.jpg" target="_blank"><img src="./assets/day-28/09.jpg" loading="lazy" /></a><a href="./assets/day-28/10.png" target="_blank"><img src="./assets/day-28/10.png" loading="lazy" /></a><a href="./assets/day-28/11.png" target="_blank"><img src="./assets/day-28/11.png" loading="lazy" /></a></div>
   </section>
 </main>
 </body>

@@ -124,6 +124,7 @@
 | **retro** | [mattpocock/skills](./engineering/retro/SKILL.md) | 总结会话摩擦、提炼仓库环境优化建议，防止每次 AI 都在同样的环境坑里踩雷（mattpocock） |
 | **correct** | [cursor/plugins](./engineering/correct/SKILL.md) | 将重复犯错固化为架构、类型、CI 拦截硬约束并验证生效，解决 Prompt 规则被无视的顽疾（pstack） |
 | **no-prose** | [cursor/plugins](./engineering/no-prose/SKILL.md) | 消融 rules/AGENTS.md 等文档废话、转为代码强拦截，缩减规则体积与 Token 浪费（pstack） |
+| **elephant-goldfish-model** | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Google 开源的 EGM（大象-金鱼模型）规格驱动开发与独立盲审 Skill 合集（含 egm-brainstorm、egm-draft、egm-review、egm-resolve、egm-drift-report、egm-lite、egm-bootstrap 等） |
 
 ---
 ## 快速使用（同步脚本）

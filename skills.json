@@ -586,6 +586,13 @@
           "url": "./engineering/no-prose/SKILL.md",
           "type": "local",
           "description": "消融 rules/AGENTS.md 等文档废话、转为代码强拦截，缩减规则体积与 Token 浪费（pstack）"
+        },
+        {
+          "name": "elephant-goldfish-model",
+          "repo": "google/elephant-goldfish-model",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "type": "github",
+          "description": "Google 开源的 EGM（大象-金鱼模型）规格驱动开发与独立盲审 Skill 合集（含 egm-brainstorm、egm-draft、egm-review、egm-resolve、egm-drift-report、egm-lite、egm-bootstrap 等）"
         }
       ]
     }
